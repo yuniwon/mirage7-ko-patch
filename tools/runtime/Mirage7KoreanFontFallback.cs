@@ -1,0 +1,128 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using BepInEx;
+using TMPro;
+using UnityEngine;
+using UnityEngine.TextCore.LowLevel;
+
+namespace Mirage7KoreanPatch
+{
+    [BepInPlugin("mirage7.ko.fontfallback", "Mirage 7 Korean Font Fallback", "0.1.0")]
+    public sealed class Mirage7KoreanFontFallback : BaseUnityPlugin
+    {
+        private TMP_FontAsset koreanFallback;
+
+        private void Awake()
+        {
+            DontDestroyOnLoad(gameObject);
+            StartCoroutine(ApplyRepeatedly());
+        }
+
+        private IEnumerator ApplyRepeatedly()
+        {
+            for (var i = 0; i < 60; i++)
+            {
+                ApplyFallback();
+                yield return new WaitForSeconds(1f);
+            }
+        }
+
+        private void ApplyFallback()
+        {
+            if (koreanFallback == null)
+            {
+                koreanFallback = CreateKoreanFallback();
+                if (koreanFallback == null)
+                {
+                    return;
+                }
+            }
+
+            AddToGlobalFallbacks(koreanFallback);
+            foreach (var fontAsset in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
+            {
+                if (fontAsset == null || fontAsset == koreanFallback)
+                {
+                    continue;
+                }
+                AddToList(fontAsset.fallbackFontAssetTable, koreanFallback);
+            }
+        }
+
+        private TMP_FontAsset CreateKoreanFallback()
+        {
+            var font = CreateFont();
+            if (font == null)
+            {
+                Logger.LogWarning("No Korean-capable Windows font was found.");
+                return null;
+            }
+
+            var asset = TMP_FontAsset.CreateFontAsset(
+                font,
+                90,
+                9,
+                GlyphRenderMode.SDFAA,
+                4096,
+                4096,
+                AtlasPopulationMode.Dynamic,
+                true);
+            asset.name = "Mirage7 Korean Fallback";
+            asset.atlasPopulationMode = AtlasPopulationMode.Dynamic;
+            asset.isMultiAtlasTexturesEnabled = true;
+            DontDestroyOnLoad(asset);
+            Logger.LogInfo("Created Korean TMP fallback font from Windows font.");
+            return asset;
+        }
+
+        private Font CreateFont()
+        {
+            var fonts = Font.GetOSInstalledFontNames();
+            foreach (var name in new[] { "Malgun Gothic", "맑은 고딕", "Arial Unicode MS" })
+            {
+                foreach (var installed in fonts)
+                {
+                    if (string.Equals(installed, name, StringComparison.OrdinalIgnoreCase))
+                    {
+                        return Font.CreateDynamicFontFromOSFont(installed, 90);
+                    }
+                }
+            }
+
+            var candidates = new[]
+            {
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgun.ttf"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgunbd.ttf")
+            };
+
+            foreach (var path in candidates)
+            {
+                if (File.Exists(path))
+                {
+                    return new Font(path);
+                }
+            }
+            return null;
+        }
+
+        private static void AddToGlobalFallbacks(TMP_FontAsset fontAsset)
+        {
+            var fallbacks = TMP_Settings.fallbackFontAssets;
+            if (fallbacks == null)
+            {
+                return;
+            }
+            AddToList(fallbacks, fontAsset);
+        }
+
+        private static void AddToList(List<TMP_FontAsset> list, TMP_FontAsset fontAsset)
+        {
+            if (list != null && fontAsset != null && !list.Contains(fontAsset))
+            {
+                list.Add(fontAsset);
+            }
+        }
+    }
+}

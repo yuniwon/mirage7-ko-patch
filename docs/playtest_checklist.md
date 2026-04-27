@@ -2,7 +2,13 @@
 
 ## Scope
 
-This checklist starts after Korean TextAssets and Korean-capable TMP font assets are loaded in-game.
+This checklist starts after Korean TextAssets and Korean-capable TMP font assets are loaded in-game. The current local test build replaces the `ENG` TextAssets, so launch the game in English to test the Korean patch.
+
+Local apply state:
+
+- Game path: `C:\Games\Mirage 7`
+- Bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-225122`
+- Font fallback log after launch: `C:\Games\Mirage 7\BepInEx\LogOutput.log`
 
 ## Smoke Test
 

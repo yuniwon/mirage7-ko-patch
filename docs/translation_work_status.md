@@ -1,6 +1,6 @@
 # Mirage 7 Korean Translation Work Status
 
-Updated: 2026-04-27, polishing pass 5
+Updated: 2026-04-27, in-game playtest apply 1
 
 ## Current State
 
@@ -10,9 +10,12 @@ Updated: 2026-04-27, polishing pass 5
 - Generated Korean TextAsset files: 32
 - Segment rows processed: 1106
 - Structural QA result: 0 issues in `qa/translation_issues.tsv`
+- In-game test install: applied to `C:\Games\Mirage 7` by replacing the duplicated `*_ENG` TextAssets in 13 Addressables bundles with the Korean working text.
+- Original bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-225122`
+- Font support: BepInEx 5 x86 installed with `Mirage7KoreanFontFallback.dll`, which injects a dynamic TMP fallback from Windows Malgun Gothic.
 - Polishing passes 1-5: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, remaining machine-translation residue in core item/exploration text, and Korean gamer persona review findings.
 
-This is a complete pre-injection Korean working set. It has not yet been injected into the game bundle and has not been checked in-game.
+This is the first in-game playtest candidate. It has been injected into the local Steam install for manual testing, but actual UI layout, scene coverage, and font rendering still need to be checked in-game.
 
 ## What Was Done
 
@@ -21,6 +24,8 @@ This is a complete pre-injection Korean working set. It has not yet been injecte
 - Added deterministic post-edit rules for glossary, common mistranslations, UI/objective normalization, item description tone, diary style, lore document tone, speaker tone, and core scene polish.
 - Kept structural `{id}` values in lore records unchanged to avoid runtime reference breakage.
 - Rebuilt 32 `_KOR.txt` TextAssets from the working segment table.
+- Applied the Korean text over the runtime `*_ENG` TextAssets so the existing English language path loads Korean during playtest.
+- Added a BepInEx/TMP font fallback plugin for Korean glyph rendering during the local test.
 - Ran QA for:
   - missing Korean text
   - duplicate stable IDs
@@ -74,8 +79,8 @@ Follow `working/glossary.tsv` as the current source of truth. Important locked t
 
 ## Known Remaining Risks
 
-- Korean font support is not present in the shipped TMP font assets; Hangul glyphs will likely render missing until a TMP font asset or fallback is added.
-- Actual injection/repacking path is still untested.
+- The shipped TMP font assets still do not contain Hangul; Korean rendering currently depends on the BepInEx fallback plugin loading correctly.
+- Addressables bundle injection now works on the local install, but catalog CRC behavior has not been tested across a full game launch/update cycle.
 - UI line length has not been verified in-game.
 - Some non-core environmental lines may still read too literal and should be polished from screenshots, but the highest-risk machine-translation residue in core item/objective/dialogue files has been reduced.
 - `Celestial Chanter`, `Waterleaf`, `Lizard Eye`, and some system terms are still marked provisional or unresolved in the glossary until screen context is available.
@@ -84,9 +89,7 @@ Follow `working/glossary.tsv` as the current source of truth. Important locked t
 
 Before public packaging:
 
-1. Add or replace Korean-capable TMP font assets.
-2. Inject or otherwise load the 32 Korean TextAsset files without touching original backups.
-3. Run a first playable smoke test through:
+1. Run a first playable smoke test through:
    - main menu and settings
    - intro sequence
    - desert start
@@ -94,4 +97,6 @@ Before public packaging:
    - Oasis of Jala
    - Temple of Aranya
    - Moon Palace final reveal
+2. If Hangul renders as boxes or blanks, inspect `C:\Games\Mirage 7\BepInEx\LogOutput.log` and revise the TMP fallback plugin before continuing translation QA.
+3. If Addressables fail to load, restore the backed-up bundles from `C:\Games\Mirage 7\_ko_patch_backup\20260427-225122` and switch to a catalog-aware or runtime text replacement path.
 4. Feed screenshot findings back into `working/glossary.tsv` and `tools/post_edit_ko_segments.py`.
