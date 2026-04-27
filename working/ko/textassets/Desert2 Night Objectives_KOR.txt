@@ -1,7 +1,7 @@
 {RECORD}
 {Spend_Night}
-나디라(나디라) 근처에서 하룻밤을 보내세요.
+나디라 곁에서 밤 보내기
 {Jiji_Eat}
-음식을 찾으러 가세요(<style=Important>%</style>)
+먹을 것 사냥하기(<style=Important>%</style>)
 {Protect}
-나디라를 보호하세요
+나디라 지키기

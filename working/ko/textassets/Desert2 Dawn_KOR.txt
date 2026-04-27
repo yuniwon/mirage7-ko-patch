@@ -6,11 +6,11 @@
 {WallTooHigh}
 이 벽은 오르기엔 너무 높아.
 {WallTooHigh2}
-먼저 올라갈 것이 필요해요...
+먼저 딛고 올라갈 만한 게 필요해...
 {WallTooHigh3}
 너무 높아서 발판이 필요해...
 {FullCanteen}
-떠나기 전에 수통을 채워야 해요.
+떠나기 전에 수통을 채워야 해.
 {MoveCrate}
 저 상자는 옮길 수 있을 것 같은데...
 {AnotherSandigger}

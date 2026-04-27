@@ -12,7 +12,7 @@
 {Rotten_Dates_Palm3}
 썩은 과일이야. 만지고 싶지 않아.
 {Rotten_Dates_Palm4}
-이 나무에는 썩은 과일이 있어요.
+이 나무에는 썩은 열매가 달려 있어.
 {CampFire_Solved}
 드디어 됐어! 정말 지쳤어, 지지.
 {CampFire_MissingItems}

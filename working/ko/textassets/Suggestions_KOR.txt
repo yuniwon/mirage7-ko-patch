@@ -38,7 +38,7 @@
 {CaveBoat_4}
 배에 걸 물건을 만들어볼 수 있을지도 몰라.
 {Molten_Gold_1}
-서둘러야 해요!
+서둘러야 해!
 {Molten_Gold_2}
 서둘러! 금속이 식기 전에...
 {Molten_Gold_3}

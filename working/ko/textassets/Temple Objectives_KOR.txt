@@ -1,11 +1,11 @@
 {RECORD}
 {Explore_Temple}
-아란야 사원 탐험
+아란야 사원 탐험하기
 {Aranya_Room}
-아란야의 방에 들어갈 방법을 찾으세요
+아란야의 방에 들어갈 방법 찾기
 {Poison}
-유독한 안개를 제거하십시오
+유독한 안개 제거하기
 {Exit}
-사원에서 나가는 길을 찾아보세요
+사원에서 나갈 길 찾기
 {Notes}
-아란야의 홀에서 <style=Important>%</style> 음악 작품을 찾으세요.
+아란야의 홀에서 음악 조각 찾기(<style=Important>%</style>)

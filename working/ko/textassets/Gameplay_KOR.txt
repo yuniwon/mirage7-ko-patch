@@ -36,7 +36,7 @@
 {Water_Full4}
 담을 공간이 부족해.
 {Water_Filled}
-내 수통이 꽉 찼어요.
+수통이 꽉 찼다.
 {No_Need_Drink}
 지금은 마실 필요 없어.
 {No_Need_Drink2}

@@ -28,13 +28,13 @@
 {Demo_Finale2}
 점점 가까워지는 것 같아!
 {Bones_Desc1}
-죽은 동물들... 이곳은 위험해요.
+죽은 동물들... 위험한 곳이야.
 {Bones_Desc2}
 좋은 징조는 아니야.
 {Bones_Desc3}
 여기 오래 머물면 안 될 것 같아.
 {Bones_Desc4}
-여기 더위는 매우 위험할 수 있어요...
+여기서는 더위도 정말 위험할 수 있어...
 {Scolopendra_Virtual_1}
 뭐야? ...마법인가?
 {Scolopendra_Virtual_2}

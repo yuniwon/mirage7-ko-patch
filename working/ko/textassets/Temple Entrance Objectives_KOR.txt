@@ -1,13 +1,13 @@
 {RECORD}
 {Enter_Temple}
-사원에 들어가세요
+사원에 들어가기
 {Wood}
-불을 피울 나무 조각 <style=Important>%</style>개를 찾으세요.
+불을 피울 나무 조각 찾기(<style=Important>%</style>)
 {Move_Mountain}
-산을 옮기다
+산 옮기기
 {Moon_To_Sun}
-달을 태양으로 바꿔라
+달을 태양처럼 빛나게 하기
 {Tears}
-아란야의 눈물을 멈춰라
+아란야의 눈물 멈추기
 {Heart}
-슬픔에 잠긴 아란야를 위로하세요
+슬픔에 잠긴 아란야 위로하기

@@ -10,7 +10,7 @@
 {Tent_Desert_Short}
 낡은 텐트다.
 {Desert_Bones_1}
-죽은 동물, 근처에 포식자가 있는 게 틀림없어요.
+죽은 동물들... 근처에 포식자가 있는 게 분명해.
 {Desert_Bones_2}
 좋은 징조는 아니야.
 {Desert_Bones_3}

@@ -1,6 +1,6 @@
 # Mirage 7 Korean Translation Work Status
 
-Updated: 2026-04-27, polishing pass 1
+Updated: 2026-04-27, polishing pass 3
 
 ## Current State
 
@@ -10,7 +10,7 @@ Updated: 2026-04-27, polishing pass 1
 - Generated Korean TextAsset files: 32
 - Segment rows processed: 1106
 - Structural QA result: 0 issues in `qa/translation_issues.tsv`
-- Polishing pass 1: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, and Moon Palace key scenes.
+- Polishing passes 1-3: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, and remaining machine-translation residue in core item/exploration text.
 
 This is a complete pre-injection Korean working set. It has not yet been injected into the game bundle and has not been checked in-game.
 
@@ -18,7 +18,7 @@ This is a complete pre-injection Korean working set. It has not yet been injecte
 
 - Built and polished a full Korean draft from the extracted English TextAssets.
 - Preserved original record order and Unity-style key structure.
-- Added deterministic post-edit rules for glossary, common mistranslations, UI/objective normalization, item description tone, diary style, lore document tone, and core scene polish.
+- Added deterministic post-edit rules for glossary, common mistranslations, UI/objective normalization, item description tone, diary style, lore document tone, speaker tone, and core scene polish.
 - Kept structural `{id}` values in lore records unchanged to avoid runtime reference breakage.
 - Rebuilt 32 `_KOR.txt` TextAssets from the working segment table.
 - Ran QA for:
@@ -44,6 +44,8 @@ High-impact areas received manual polish:
 - diary entries
 - major Project Mirage lore documents
 - core inventory/item descriptions
+- hybrid narration and major objective text
+- residual machine-translation terms such as `입니다/이에요` in item descriptions, duplicate names, and overly literal object labels
 
 Lower-risk environmental lines and some secondary object descriptions are still machine-assisted with deterministic post-edits. These should be reviewed during playtest by screenshot and scene context rather than line-by-line before injection.
 
@@ -74,7 +76,7 @@ Follow `working/glossary.tsv` as the current source of truth. Important locked t
 - Korean font support is not present in the shipped TMP font assets; Hangul glyphs will likely render missing until a TMP font asset or fallback is added.
 - Actual injection/repacking path is still untested.
 - UI line length has not been verified in-game.
-- Some non-core environmental lines may still read too literal and should be polished from screenshots.
+- Some non-core environmental lines may still read too literal and should be polished from screenshots, but the highest-risk machine-translation residue in core item/objective/dialogue files has been reduced.
 - `Celestial Chanter`, `Waterleaf`, `Lizard Eye`, and some system terms are still marked provisional or unresolved in the glossary until screen context is available.
 
 ## Next Gate
