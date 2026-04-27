@@ -1,0 +1,3042 @@
+[
+  {
+    "name": "Caves Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Caves_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Collectibles_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Collectibles_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Collectibles_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Collectibles_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Collectibles_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Descriptions_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Descriptions_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Descriptions_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Descriptions_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Descriptions_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert 2_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert 2_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert 2_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert 2_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert 2_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Dawn_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Dialogue_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Dialogue_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Dialogue_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Dialogue_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Dialogue_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Night Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert2 Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Desert_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Diary_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Diary_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Diary_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Diary_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Diary_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Gameplay_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Gameplay_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Gameplay_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Gameplay_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Gameplay_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Hybrid_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Hybrid_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Hybrid_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Hybrid_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Hybrid_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Intro_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Intro_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Intro_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Intro_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Intro_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Jala_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "KeyHints_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "KeyHints_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "KeyHints_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "KeyHints_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "KeyHints_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "LevelTitles_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "LevelTitles_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "LevelTitles_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "LevelTitles_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "LevelTitles_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Lore_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Lore_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Lore_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Lore_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Lore_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "MapNames_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "MapNames_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "MapNames_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "MapNames_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "MapNames_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Menu_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Menu_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Menu_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Menu_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Menu_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Palace_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Suggestions_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Suggestions_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Suggestions_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Suggestions_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Suggestions_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Entrance Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Entrance Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Entrance Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Entrance Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Entrance Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Objectives_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Objectives_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Objectives_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Objectives_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple Objectives_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "TempleEntrance_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "TempleEntrance_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "TempleEntrance_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "TempleEntrance_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "TempleEntrance_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Temple_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "To Oasis_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "To Oasis_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "To Oasis_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "To Oasis_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "To Oasis_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Tutorials_DE",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Tutorials_ENG",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Tutorials_FR",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Tutorials_ITA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  },
+  {
+    "name": "Tutorials_SPA",
+    "bundle_count": 13,
+    "bundles": [
+      "caves_scenes_all_9c71d70f7344c16e941415735dd4353f.bundle",
+      "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle",
+      "desert2_scenes_all_4281d781d5be8c2a1accccc1a539a7f6.bundle",
+      "desert2dawn_scenes_all_1ad1a3352763dd2dbdd7661294f958e3.bundle",
+      "desert2night_scenes_all_5db6da11bf3bdb0babacfd575df4178c.bundle",
+      "desert_scenes_all_d9e0e4f18037f067aa371cbf62f05ef9.bundle",
+      "intro_scenes_all_e9d5cbce2d138ea4e57934f1e8ef5da4.bundle",
+      "jala_scenes_all_cd1857460134254e6d5ee9b8c38c7e93.bundle",
+      "mainmenu_scenes_all_6ce9ee76ad9a75fd831ce8d24d93bcdb.bundle",
+      "palace_scenes_all_490c38074442366344ce974bfa8cbace.bundle",
+      "temple_scenes_all_8d2f4d36da7effa9306262d4bf17c821.bundle",
+      "templeentrance_scenes_all_051daa40f05cd21702847a1d62bb75b8.bundle",
+      "tooasis_scenes_all_d3977619858b553607ecc6efcc5a9569.bundle"
+    ]
+  }
+]

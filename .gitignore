@@ -1,0 +1,45 @@
+# Local extraction output containing original game text
+/working/source_text/
+/working/extracted/
+/working/raw/
+
+# Local Korean work exports can be selectively added later
+/working/tmp/
+/working/cache/
+
+# Original game files must never be committed
+Mirage7.exe
+Mirage7_Data/
+UnityPlayer.dll
+UnityCrashHandler*.exe
+MonoBleedingEdge/
+_Redist/
+*.bundle
+*.assets
+*.resS
+*.resource
+*.dll
+*.exe
+*.dat
+
+# Release/build artifacts
+/release/*.zip
+/release/*.7z
+/release/*.exe
+/release/*.msi
+/dist/
+/build/
+
+# Logs and local tooling
+*.log
+*.tmp
+.venv/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+
+# OS/editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,161 @@
+name	language	category	source_bundle	output_path	chars	records	translatable_line_estimate	duplicate_bundle_count
+Caves Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Caves Objectives_DE.txt	179	1	4	13
+Caves_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Caves_DE.txt	788	1	14	13
+Collectibles_DE	DE	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Collectibles_DE.txt	12526	1	244	13
+Descriptions_DE	DE	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Descriptions_DE.txt	1568	1	25	13
+Desert 2_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert 2_DE.txt	1268	1	19	13
+Desert Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert Objectives_DE.txt	548	1	11	13
+Desert2 Dawn Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert2 Dawn Objectives_DE.txt	223	1	5	13
+Desert2 Dawn_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert2 Dawn_DE.txt	878	1	14	13
+Desert2 Night Dialogue_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert2 Night Dialogue_DE.txt	1925	1	22	13
+Desert2 Night Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert2 Night Objectives_DE.txt	159	1	3	13
+Desert2 Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert2 Objectives_DE.txt	478	1	8	13
+Desert_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Desert_DE.txt	1470	1	24	13
+Diary_DE	DE	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Diary_DE.txt	3785	1	51	13
+Gameplay_DE	DE	system_barks	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Gameplay_DE.txt	3697	1	79	13
+Hybrid_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Hybrid_DE.txt	711	1	14	13
+Intro_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Intro_DE.txt	803	1	17	13
+Jala Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Jala Objectives_DE.txt	335	1	8	13
+Jala_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Jala_DE.txt	3574	1	46	13
+KeyHints_DE	DE	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/KeyHints_DE.txt	487	1	19	13
+LevelTitles_DE	DE	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/LevelTitles_DE.txt	280	1	8	13
+Lore_DE	DE	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Lore_DE.txt	18003	42	269	13
+MapNames_DE	DE	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/MapNames_DE.txt	220	1	8	13
+Menu_DE	DE	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Menu_DE.txt	2793	1	96	13
+Palace_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Palace_DE.txt	7764	1	101	13
+Palace_Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Palace_Objectives_DE.txt	239	1	5	13
+Suggestions_DE	DE	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Suggestions_DE.txt	1534	1	23	13
+Temple Entrance Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Temple Entrance Objectives_DE.txt	273	1	6	13
+Temple Objectives_DE	DE	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Temple Objectives_DE.txt	272	1	5	13
+Temple_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Temple_DE.txt	5713	1	71	13
+TempleEntrance_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/TempleEntrance_DE.txt	2677	1	31	13
+To Oasis_DE	DE	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/To Oasis_DE.txt	92	1	2	13
+Tutorials_DE	DE	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/DE/Tutorials_DE.txt	3034	1	55	13
+Caves Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Caves Objectives_ENG.txt	150	1	4	13
+Caves_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Caves_ENG.txt	700	1	14	13
+Collectibles_ENG	ENG	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Collectibles_ENG.txt	11247	1	244	13
+Descriptions_ENG	ENG	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Descriptions_ENG.txt	1438	1	25	13
+Desert 2_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert 2_ENG.txt	1077	1	19	13
+Desert Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert Objectives_ENG.txt	466	1	11	13
+Desert2 Dawn Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert2 Dawn Objectives_ENG.txt	211	1	5	13
+Desert2 Dawn_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert2 Dawn_ENG.txt	785	1	14	13
+Desert2 Night Dialogue_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert2 Night Dialogue_ENG.txt	1710	1	22	13
+Desert2 Night Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert2 Night Objectives_ENG.txt	148	1	3	13
+Desert2 Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert2 Objectives_ENG.txt	418	1	8	13
+Desert_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Desert_ENG.txt	1300	1	24	13
+Diary_ENG	ENG	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Diary_ENG.txt	3118	1	51	13
+Gameplay_ENG	ENG	system_barks	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Gameplay_ENG.txt	3220	1	80	13
+Hybrid_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Hybrid_ENG.txt	651	1	14	13
+Intro_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Intro_ENG.txt	732	1	17	13
+Jala Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Jala Objectives_ENG.txt	315	1	8	13
+Jala_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Jala_ENG.txt	3248	1	46	13
+KeyHints_ENG	ENG	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/KeyHints_ENG.txt	450	1	19	13
+LevelTitles_ENG	ENG	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/LevelTitles_ENG.txt	269	1	8	13
+Lore_ENG	ENG	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Lore_ENG.txt	15595	42	270	13
+MapNames_ENG	ENG	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/MapNames_ENG.txt	216	1	8	13
+Menu_ENG	ENG	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Menu_ENG.txt	2504	1	96	13
+Palace_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Palace_ENG.txt	6786	1	101	13
+Palace_Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Palace_Objectives_ENG.txt	228	1	5	13
+Suggestions_ENG	ENG	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Suggestions_ENG.txt	1359	1	23	13
+Temple Entrance Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Temple Entrance Objectives_ENG.txt	263	1	6	13
+Temple Objectives_ENG	ENG	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Temple Objectives_ENG.txt	262	1	5	13
+Temple_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Temple_ENG.txt	5117	1	71	13
+TempleEntrance_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/TempleEntrance_ENG.txt	2395	1	31	13
+To Oasis_ENG	ENG	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/To Oasis_ENG.txt	86	1	2	13
+Tutorials_ENG	ENG	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ENG/Tutorials_ENG.txt	2744	1	55	13
+Caves Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Caves Objectives_FR.txt	174	1	4	13
+Caves_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Caves_FR.txt	769	1	14	13
+Collectibles_FR	FR	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Collectibles_FR.txt	12312	1	244	13
+Descriptions_FR	FR	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Descriptions_FR.txt	1471	1	25	13
+Desert 2_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert 2_FR.txt	1191	1	19	13
+Desert Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert Objectives_FR.txt	470	1	11	13
+Desert2 Dawn Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert2 Dawn Objectives_FR.txt	226	1	5	13
+Desert2 Dawn_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert2 Dawn_FR.txt	883	1	14	13
+Desert2 Night Dialogue_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert2 Night Dialogue_FR.txt	1842	1	22	13
+Desert2 Night Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert2 Night Objectives_FR.txt	148	1	3	13
+Desert2 Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert2 Objectives_FR.txt	440	1	8	13
+Desert_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Desert_FR.txt	1456	1	24	13
+Diary_FR	FR	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Diary_FR.txt	3558	1	51	13
+Gameplay_FR	FR	system_barks	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Gameplay_FR.txt	3584	1	79	13
+Hybrid_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Hybrid_FR.txt	692	1	14	13
+Intro_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Intro_FR.txt	764	1	17	13
+Jala Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Jala Objectives_FR.txt	350	1	8	13
+Jala_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Jala_FR.txt	3642	1	46	13
+KeyHints_FR	FR	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/KeyHints_FR.txt	454	1	19	13
+LevelTitles_FR	FR	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/LevelTitles_FR.txt	286	1	8	13
+Lore_FR	FR	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Lore_FR.txt	17599	42	270	13
+MapNames_FR	FR	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/MapNames_FR.txt	221	1	8	13
+Menu_FR	FR	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Menu_FR.txt	2780	1	96	13
+Palace_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Palace_FR.txt	7335	1	101	13
+Palace_Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Palace_Objectives_FR.txt	253	1	5	13
+Suggestions_FR	FR	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Suggestions_FR.txt	1514	1	23	13
+Temple Entrance Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Temple Entrance Objectives_FR.txt	284	1	6	13
+Temple Objectives_FR	FR	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Temple Objectives_FR.txt	302	1	5	13
+Temple_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Temple_FR.txt	5609	1	71	13
+TempleEntrance_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/TempleEntrance_FR.txt	2714	1	31	13
+To Oasis_FR	FR	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/To Oasis_FR.txt	85	1	2	13
+Tutorials_FR	FR	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/FR/Tutorials_FR.txt	3056	1	56	13
+Caves Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Caves Objectives_ITA.txt	171	1	4	13
+Caves_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Caves_ITA.txt	728	1	14	13
+Collectibles_ITA	ITA	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Collectibles_ITA.txt	12161	1	244	13
+Descriptions_ITA	ITA	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Descriptions_ITA.txt	1456	1	25	13
+Desert 2_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert 2_ITA.txt	1133	1	19	13
+Desert Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert Objectives_ITA.txt	510	1	11	13
+Desert2 Dawn Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert2 Dawn Objectives_ITA.txt	232	1	5	13
+Desert2 Dawn_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert2 Dawn_ITA.txt	802	1	14	13
+Desert2 Night Dialogue_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert2 Night Dialogue_ITA.txt	1684	1	22	13
+Desert2 Night Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert2 Night Objectives_ITA.txt	149	1	3	13
+Desert2 Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert2 Objectives_ITA.txt	468	1	8	13
+Desert_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Desert_ITA.txt	1327	1	24	13
+Diary_ITA	ITA	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Diary_ITA.txt	3192	1	51	13
+Gameplay_ITA	ITA	system_barks	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Gameplay_ITA.txt	3296	1	80	13
+Hybrid_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Hybrid_ITA.txt	641	1	14	13
+Intro_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Intro_ITA.txt	799	1	17	13
+Jala Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Jala Objectives_ITA.txt	345	1	8	13
+Jala_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Jala_ITA.txt	3311	1	46	13
+KeyHints_ITA	ITA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/KeyHints_ITA.txt	515	1	19	13
+LevelTitles_ITA	ITA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/LevelTitles_ITA.txt	268	1	8	13
+Lore_ITA	ITA	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Lore_ITA.txt	16174	42	270	13
+MapNames_ITA	ITA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/MapNames_ITA.txt	223	1	8	13
+Menu_ITA	ITA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Menu_ITA.txt	2715	1	96	13
+Palace_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Palace_ITA.txt	7209	1	101	13
+Palace_Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Palace_Objectives_ITA.txt	264	1	5	13
+Suggestions_ITA	ITA	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Suggestions_ITA.txt	1492	1	23	13
+Temple Entrance Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Temple Entrance Objectives_ITA.txt	284	1	6	13
+Temple Objectives_ITA	ITA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Temple Objectives_ITA.txt	284	1	5	13
+Temple_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Temple_ITA.txt	5506	1	71	13
+TempleEntrance_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/TempleEntrance_ITA.txt	2445	1	31	13
+To Oasis_ITA	ITA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/To Oasis_ITA.txt	89	1	2	13
+Tutorials_ITA	ITA	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/ITA/Tutorials_ITA.txt	2975	1	55	13
+Caves Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Caves Objectives_SPA.txt	147	1	4	13
+Caves_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Caves_SPA.txt	698	1	14	13
+Collectibles_SPA	SPA	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Collectibles_SPA.txt	11542	1	246	13
+Descriptions_SPA	SPA	items_and_examine	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Descriptions_SPA.txt	1389	1	25	13
+Desert 2_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert 2_SPA.txt	1046	1	19	13
+Desert Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert Objectives_SPA.txt	494	1	11	13
+Desert2 Dawn Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert2 Dawn Objectives_SPA.txt	224	1	5	13
+Desert2 Dawn_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert2 Dawn_SPA.txt	768	1	14	13
+Desert2 Night Dialogue_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert2 Night Dialogue_SPA.txt	1706	1	22	13
+Desert2 Night Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert2 Night Objectives_SPA.txt	137	1	3	13
+Desert2 Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert2 Objectives_SPA.txt	405	1	8	13
+Desert_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Desert_SPA.txt	1372	1	24	13
+Diary_SPA	SPA	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Diary_SPA.txt	3088	1	51	13
+Gameplay_SPA	SPA	system_barks	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Gameplay_SPA.txt	3339	1	80	13
+Hybrid_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Hybrid_SPA.txt	622	1	14	13
+Intro_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Intro_SPA.txt	761	1	17	13
+Jala Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Jala Objectives_SPA.txt	324	1	8	13
+Jala_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Jala_SPA.txt	3153	1	46	13
+KeyHints_SPA	SPA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/KeyHints_SPA.txt	498	1	19	13
+LevelTitles_SPA	SPA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/LevelTitles_SPA.txt	275	1	8	13
+Lore_SPA	SPA	lore	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Lore_SPA.txt	15852	42	270	13
+MapNames_SPA	SPA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/MapNames_SPA.txt	221	1	8	13
+Menu_SPA	SPA	ui	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Menu_SPA.txt	2795	1	97	13
+Palace_Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Palace_Objectives_SPA.txt	261	1	5	13
+Palace_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Palace_SPA.txt	6857	1	101	13
+Suggestions_SPA	SPA	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Suggestions_SPA.txt	1345	1	23	13
+Temple Entrance Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Temple Entrance Objectives_SPA.txt	264	1	6	13
+Temple Objectives_SPA	SPA	objectives	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Temple Objectives_SPA.txt	272	1	5	13
+Temple_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Temple_SPA.txt	5221	1	71	13
+TempleEntrance_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/TempleEntrance_SPA.txt	2517	1	31	13
+To Oasis_SPA	SPA	dialogue_or_scene	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/To Oasis_SPA.txt	78	1	2	13
+Tutorials_SPA	SPA	tutorial	defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle	working/source_text/textassets/SPA/Tutorials_SPA.txt	2837	1	55	13

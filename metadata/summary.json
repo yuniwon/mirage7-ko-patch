@@ -1,0 +1,17 @@
+{
+  "root": "C:\\Games\\Mirage 7",
+  "total_textassets": 160,
+  "languages": [
+    "DE",
+    "ENG",
+    "FR",
+    "ITA",
+    "SPA"
+  ],
+  "english_textassets": 32,
+  "english_records": 73,
+  "english_translatable_line_estimate": 1309,
+  "english_segments": 1106,
+  "english_segments_needing_translation": 1105,
+  "canonical_bundle": "defaultlocalgroup_assets_all_3986feed61f1b5e894f8ebe18baab5a5.bundle"
+}
