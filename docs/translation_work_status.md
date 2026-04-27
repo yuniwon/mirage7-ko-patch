@@ -1,6 +1,6 @@
 # Mirage 7 Korean Translation Work Status
 
-Updated: 2026-04-27
+Updated: 2026-04-27, polishing pass 1
 
 ## Current State
 
@@ -10,14 +10,15 @@ Updated: 2026-04-27
 - Generated Korean TextAsset files: 32
 - Segment rows processed: 1106
 - Structural QA result: 0 issues in `qa/translation_issues.tsv`
+- Polishing pass 1: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, and Moon Palace key scenes.
 
 This is a complete pre-injection Korean working set. It has not yet been injected into the game bundle and has not been checked in-game.
 
 ## What Was Done
 
-- Built a full Korean draft from the extracted English TextAssets.
+- Built and polished a full Korean draft from the extracted English TextAssets.
 - Preserved original record order and Unity-style key structure.
-- Added deterministic post-edit rules for glossary, common mistranslations, and core scene polish.
+- Added deterministic post-edit rules for glossary, common mistranslations, UI/objective normalization, item description tone, diary style, lore document tone, and core scene polish.
 - Kept structural `{id}` values in lore records unchanged to avoid runtime reference breakage.
 - Rebuilt 32 `_KOR.txt` TextAssets from the working segment table.
 - Ran QA for:
@@ -32,15 +33,19 @@ This is a complete pre-injection Korean working set. It has not yet been injecte
 
 The current output is usable as the first in-game test candidate, not a final public release candidate.
 
-High-impact narrative scenes received manual polish:
+High-impact areas received manual polish:
 
 - opening military sequence
 - first Vizier encounter
 - Oasis of Jala / Witch dialogue
 - Temple of Aranya story and gate dialogue
 - Moon Palace / final reveal sequence
+- objectives, tutorials, and common interaction feedback
+- diary entries
+- major Project Mirage lore documents
+- core inventory/item descriptions
 
-Lower-risk interaction, item, diary, and environmental lines are mostly machine-assisted with deterministic post-edits. These should be reviewed during playtest by screenshot and scene context rather than line-by-line before injection.
+Lower-risk environmental lines and some secondary object descriptions are still machine-assisted with deterministic post-edits. These should be reviewed during playtest by screenshot and scene context rather than line-by-line before injection.
 
 ## Locked Terms
 

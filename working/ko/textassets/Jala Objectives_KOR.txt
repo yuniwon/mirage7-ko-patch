@@ -1,17 +1,17 @@
 {RECORD}
 {MoonCake}
-월병을 준비하세요
+월병 준비하기
 {Tea}
-대추차를 준비하세요
+대추야자차 준비하기
 {Dates}
-대추야자를 모으기(<style=Important>%</style>)
+대추야자 모으기(<style=Important>%</style>)
 {Poison}
-강한 독을 찾아라
+강한 독 찾기
 {Palace}
-달의 궁전에 입장하세요
+달의 궁전에 들어가기
 {Wind_Chimes}
-바람 차임 만들기
+풍경 만들기
 {Back_To_Witch}
-마녀에게 다시 말을 걸어보세요
+마녀와 다시 이야기하기
 {Sanctuary}
-성소에 들어가다
+성소에 들어가기
