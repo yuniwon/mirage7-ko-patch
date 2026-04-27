@@ -1,0 +1,23 @@
+{RECORD}
+{Wake_Nadira}
+웨이크 나디라
+{Drink_Canteen}
+물 좀 마셔
+{Take_Canteen}
+캠프 근처 수통을 검색하세요
+{Examine_Canteen}
+수통을 조사해 보세요
+{Fill_Canteen}
+수통을 채울 방법을 찾아보세요
+{Fill_Canteen2}
+수통을 채우려면 물잎풀을 <style=Important>%</style>개 더 모으세요
+{Reach_Dune}
+모래 언덕 꼭대기에 도달하세요
+{Jump}
+점프하다
+{Climb}
+모래 언덕에 올라보세요
+{Sandigger}
+샌디거를 죽여라
+{Exa_Sandigger}
+샌디거의 시체를 조사하세요

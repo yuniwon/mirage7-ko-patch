@@ -1,0 +1,11 @@
+{RECORD}
+{Meet_Taishma}
+타이슈마 공주를 만나보세요
+{Open_Secret_Passage}
+비밀 통로를 여는 방법을 찾아보세요
+{Throne_Room}
+왕좌의 방 문을 열어라
+{Eyes}
+눈 수수께끼를 풀어보세요
+{Dolls}
+소원을 소원으로 바꾸세요

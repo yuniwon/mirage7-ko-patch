@@ -1,0 +1,161 @@
+{RECORD}
+{Close}
+닫기
+{Rotate}
+회전
+{ChangeItem}
+아이템 변경
+{UseItem}
+사용
+{Skip} // skip cutscenes
+건너뛰기
+{Hold} // holding a key
+길게 누르기
+{EOTW_1}
+이것이 맵의 끝입니다!
+{AwayFromQuest_1}
+나는 그것이 잘못된 방법이라고 생각합니다.
+{AwayFromQuest_2}
+그건 잘못된 방향이에요.
+{AwayFromQuest_3}
+그쪽으로 갈 이유가 없습니다.
+{No_Canteen}
+나는 내 수통을 가지고 있지 않습니다.
+{No_Water1}
+내 수통이 비어 있어요.
+{No_Water2}
+물이 남지 않았습니다.
+{No_Water3}
+물이 떨어졌어요.
+{Water_Full}
+필요하지 않습니다.
+{Water_Full2}
+나는 이미 물을 충분히 가지고 있습니다.
+{Water_Full3}
+내 수통이 꽉 찼어요.
+{Water_Full4}
+그럴 공간이 부족해요.
+{Water_Filled}
+내 수통이 꽉 찼어요.
+{No_Need_Drink}
+나는 마실 필요가 없습니다.
+{No_Need_Drink2}
+나는 목이 마르지 않습니다.
+{No_Need_Drink3}
+지금은 아닙니다.
+{No_Need_Drink4}
+나는 지금 술을 마시고 싶지 않습니다.
+{Too_Many}
+그럴 공간이 없어요.
+{Too_Many2}
+공간이 충분하지 않습니다.
+{Too_Many3}
+나는 이미 그것들을 너무 많이 가지고 있습니다.
+{Too_Many4}
+필요하지 않습니다.
+{Key_Used}
+열쇠를 사용했다
+{No_Bullets_1}
+총알이 떨어졌어요!
+{No_Bullets_2}
+더 이상 던질 돌은 없어...
+{No_Bullets_3}
+돌이 다 떨어졌어요.
+{No_Bullets_4}
+던질 게 없어요.
+{No_Bullets_5}
+내 새총에는 돌이 필요해...
+{Need_Free_Hands_1}
+그러려면 두 손이 모두 필요해요.
+{Need_Free_Hands_2}
+내 두 손은 모두 자유로워야 한다.
+{Need_Free_Hands_3}
+횃불을 들고 있는 동안은 아니고...
+{Forced_Torch_1}
+지금은 끌 수가 없어요...
+{Forced_Torch_2}
+너무 어두워서 꺼낼 수 없습니다.
+{Forced_Torch_3}
+너무 어두워서 아무것도 안 보여요!
+{Not_Enough_Speed_1}
+더 빨리 달려야 해...
+{Not_Enough_Speed_2}
+너무 느렸어...
+{Not_Enough_Speed_3}
+속도가 부족해...
+{Not_Enough_Speed_4}
+더 빨라야 해...
+{Not_Enough_Speed_5}
+속도가 더 필요해...
+{NewDiaryNote}
+새 일지
+{NewLore}
+문서 읽기
+{Too_Dark_1}
+너무 어둡다.
+{Too_Dark_2}
+빛이 없으면 더 이상 진행할 수 없습니다.
+{Too_Dark_3}
+그쪽으로 가려면 빛이 필요해요...
+{No_Combine_1}
+작동하지 않습니다.
+{No_Combine_2}
+음... 아니.
+{No_Combine_3}
+그들은 서로 맞지 않을 것입니다.
+{No_Combine_4}
+나는 그것이 작동하지 않는 것 같아요.
+{No_Combine_5}
+어떻게 볼 수 없습니다.
+{No_Combine_6}
+그들은 결합되지 않습니다.
+{No_Combine_7}
+나는 그들이 함께 일하게 할 수 없습니다.
+{No_Combine_8}
+이것들을 결합해도 소용이 없습니다.
+{Too_Hot_1}
+너무 더워요!
+{Too_Hot_2}
+아니, 손을 태워버릴 거야!
+{Too_Hot_3}
+맨손으로 만지면 안되는데...
+{Too_Hot_4}
+만지지엔 너무 뜨거워요...
+{Jiji_Deploy_1}
+지지야, 네 도움이 필요해.
+{Jiji_Deploy_2}
+이제 당신에게 달렸습니다, 지지.
+{Jiji_Deploy_3}
+나를 도와줄래, 지지?
+{Jiji_Back_1}
+다시 가는 거야, 지지.
+{Jiji_Back_2}
+지지, 돌아왔구나!
+{Jiji_Back_3}
+보고 싶었어, 지지.
+{No_Effect_1}
+효과가 없습니다!
+{No_Effect_2}
+피해를 입힐 수는 없어요!
+{No_Effect_3}
+내 공격에 면역이다!
+{No_Effect_4}
+나는 그것을 다치게 할 수 없습니다!
+{No_Effect_5}
+손상시킬 수는 없어요
+{No_Notes_1}
+아직도 무슨 게임을 해야할지 모르겠어요...
+{No_Notes_2}
+올바른 음악을 연주하는 방법을 모르겠습니다 ...
+{No_Notes_3}
+아직은 아닙니다. 일부 메모가 잘못되었을 수 있습니다.
+{Wrong_Notes_1}
+제가 뭔가 잘못한 것 같아요...
+{Wrong_Notes_2}
+어쩌면 모든 메모가 정확하지 않았을 수도 있습니다 ...
+{Wrong_Notes_3}
+제대로 플레이했는지는 모르겠지만...
+{Wrong_Notes_4}
+제가 메모를 잘못한 게 확실해요...
+{Repeat_Music}
+다시 들어보세요

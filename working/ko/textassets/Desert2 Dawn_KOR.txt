@@ -1,0 +1,29 @@
+{RECORD}
+{Nadira_01}
+정말 이상한 꿈이에요!
+{Nadira_02}
+자, 지지야, 해가 더 뜨거워지지 전에 가자.
+{WallTooHigh}
+나는 키가 크지 않아서 이 벽을 오를 수 없습니다.
+{WallTooHigh2}
+먼저 올라갈 것이 필요해요...
+{WallTooHigh3}
+너무 높아서 발판이 필요해...
+{FullCanteen}
+떠나기 전에 수통을 채워야 해요.
+{MoveCrate}
+저 상자는 옮길 수 있을 것 같은데...
+{AnotherSandigger}
+또 다른 샌디거, 지지!
+{Skeleton_Desc}
+분명 나보다 먼저 이런 길을 걸어간 사람이 있을텐데...
+{Skeleton_Desc_Short1}
+오래 전에 여기서 누군가가 죽었습니다.
+{Skeleton_Desc_Short2}
+불쌍한 순례자여, 그녀는 아마도 성전으로 가는 길이었을 것입니다.
+{Skeleton_Desc_Short3}
+사망한 지 몇 년이 된 것 같습니다.
+{Fall_What}
+무엇...
+{Fall_Aahh}
+아아아아!

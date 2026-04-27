@@ -1,0 +1,29 @@
+{RECORD}
+{Wakeup}
+일어나세요, 나디라.
+{Fire_And_Hunger}
+화재와 굶주림...
+{Fire_And_Hunger2}
+연기 냄새가 거의 나네요.
+{They're_Coming}
+그들은 그녀를 위해 오고 있다.
+{Eaten_By_Ground}
+땅바닥에서 먹음...
+{Eaten_By_Ground2}
+어둠과 그 위험을 받아들이십시오.
+{Eaten_By_Ground3}
+그녀는 두려움을 느끼나요?
+{Caves_1}
+그들이 어둠 속에서 기어가는 소리가 들립니다...
+{Caves_2}
+물과 뼈...피부에 닿는 물방울...젖은 옷...
+{Caves_3}
+이게 추억인가요?
+{Aranya_Room}
+부서진 삶의 이야기.
+{Mirrors_Room}
+빛은 끝없는 고통을 종식시킵니다.
+{Sanctuary}
+그녀는 유일한 사람이 아닙니다.
+{NotTheOnlyOne}
+그녀는 유일한 사람이 아닙니다.

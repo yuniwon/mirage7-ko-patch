@@ -1,0 +1,17 @@
+{RECORD}
+{Desert2}
+몇 시간 뒤...
+{Desert2_Night}
+그날 밤...
+{Desert2_Dawn}
+다음 날 아침...
+{Caves}
+속삭이는 어둠
+{Temple_Entrance}
+아란야 사원
+{To_Oasis}
+오랜 시간이 흐른 뒤...
+{Jala}
+잘라의 오아시스
+{Palace}
+달의 궁전

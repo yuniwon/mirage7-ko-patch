@@ -1,0 +1,9 @@
+{RECORD}
+{Find_Way_Out}
+탈출구를 찾아보세요
+{Find_Light}
+광원 찾기
+{Use_boat}
+보트를 이용하세요
+{Find_way_boat}
+보트에 닿을 방법을 찾아보세요

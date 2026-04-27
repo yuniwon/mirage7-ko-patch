@@ -1,0 +1,7 @@
+{RECORD}
+{Spend_Night}
+나디라(나디라) 근처에서 하룻밤을 보내세요.
+{Jiji_Eat}
+음식을 찾으러 가세요(<style=Important>%</style>)
+{Protect}
+나디라를 보호하세요

@@ -1,0 +1,39 @@
+{RECORD}
+{Key_Sprint}
+달리기
+{Key_Climb}
+오르기
+{Key_Jump}
+점프
+{Key_Esamine}
+살펴보기
+{Key_Pickup}
+줍기
+{Key_Interact}
+상호작용
+{Key_Detective}
+도마뱀 눈
+{Key_Roll}
+구르기
+{Key_Sliding}
+미끄러지지
+{Key_Drink}
+마시기
+{Key_Inventory}
+소지품
+{Key_DrawWeapon}
+단검
+{Key_WeaponOff}
+집어넣기
+{Key_Melee}
+근접 공격
+{Key_Torch}
+횃불 끄기
+{Key_Torch_On}
+횃불 켜기
+{Key_Ranged_Aim}
+조준
+{Key_Ranged_Shoot}
+발사
+{Key_Exit}
+나가기

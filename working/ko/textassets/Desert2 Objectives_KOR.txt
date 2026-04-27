@@ -1,0 +1,17 @@
+{RECORD}
+{Find_Spot}
+밤을 보낼 안전한 장소를 찾으세요
+{Examine_Camp}
+캠프를 조사해 보세요
+{Find_Wood}
+태울 마른 나무 막대기를 찾으세요(<style=Important>%</style>).
+{Find_FlintAndSteel}
+불을 피울 방법을 찾아보세요
+{Find_Food}
+음식을 찾아보세요
+{Get_Dates}
+과일을 모으는 방법을 찾아보세요
+{Collect_Dates}
+떨어진 과일을 모아보세요 (<style=Important>%</style>)
+{StartFire}
+불을 피우고 밤을 보내세요

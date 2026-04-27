@@ -1,0 +1,480 @@
+{RECORD}
+{Canteen} // container of drinkable water
+수통
+{Canteen_Found}
+내 수통이야!
+{Canteen_Desc}
+내 수통이다.
+{Canteen_Tap}
+캡이 헐거워서 물이 많이 낭비되었습니다.
+{Canteen_Name}
+수통에 내 여동생 이름과 내 이름을 새겼는데...
+{WaterPlant}
+물잎풀
+{WaterPlant_Desc}
+줄기 안에 물을 저장하는 사막 식물입니다.
+{WaterPlant_Water}
+짜내면 수통에 담을 물을 얻을 수 있다.
+{Nadira_Dagger_Name}
+내 단검
+{Nadira_Dagger_Desc}
+여러 세대 동안 우리 집안에 전해 내려온 단검이다.
+날카롭고 균형이 잘 잡혀 있다. 내가 가진 유일한 호신 도구다.
+{Canteen_Filled}
+물
+{Canteen_Full}
+물이 가득 차 있어요.
+{Canteen_NearlyFull}
+대부분 꽉 찼어요.
+{Canteen_HalfFull}
+반쯤 찼어요.
+{Canteen_NearlyEmpty}
+대부분 비어 있습니다.
+{Canteen_Empty}
+비어 있습니다.
+{Lute_Name}
+천상의 찬터
+{Lute Desc}
+고대의 마법 류트다. 아란야의 아들 아심의 영혼이 담겨 있다.
+재상은 잃어버린 공주 타이슈마를 알현하려면 이것이 필요하다고 했다.
+{Tendon_Name}
+샌디거 힘줄
+{Tendon_Desc}
+힘줄은 끈적끈적한 점액으로 덮여 있지만 강하고 탄력적입니다.
+{Sling_Wood_Name}
+갈라진 나뭇가지
+{Sling_Wood_Desc}
+튼튼하게 갈라진 나뭇가지다.
+{Sling_Wood_Clue}
+이걸 깎으면 새총을 만들 수 있을 것 같다.
+{Sling_Raw_Name}
+새총 손잡이
+{Sling_Raw_Desc}
+나뭇가지를 깎아 새총 손잡이를 만들었다. 이제 여기에 묶을 탄력 있는 것이 필요하다.
+{Sling_Name}
+새총
+{Sling_Desc}
+내가 직접 만든 새총.
+{Flint_Name}
+부싯돌
+{Flint_Desc}
+부싯돌.
+{Flint_Clue}
+강철에 부딪히면 불꽃을 생성하는 데 사용할 수 있습니다.
+{FlintAnDSteel_Name}
+부싯돌과 부시
+{FlintAnDSteel_Desc}
+단검과 부싯돌을 함께 쓰면 쉽게 불을 붙일 수 있다.
+{Dates_Name}
+대추야자
+{Dates_Desc}
+맛있는 대추야자.
+{SlingStone_Name}
+돌멩이
+{SlingStone_Desc}
+발사체로 사용할 수 있는 튼튼하고 가벼운 돌입니다.
+{SlingStone_Clue}
+새총의 발사체로 사용할 수 있습니다.
+{Medallion_Name}
+메달
+{Medallion_Desc}
+내가 목에 건 것과 아주 비슷한 메달이다. 여동생 라샤가 준 선물이다.
+{Medallion_Clue_0}
+중앙에 있는 돌이 깨졌습니다. 충격에서 살아남지 못한 것 같습니다.
+{Medallion_Clue_1}
+뒷면에 내 여동생의 이름이 새겨져 있어! 내 메달처럼 보이는데... 말도 안 돼. 내 건 이미 가지고 있잖아.
+{Medallion_Clue_Dialogue1}
+뒷면에는 언니 이름이 새겨져 있어요!
+{Medallion_Clue_Dialogue2}
+내 메달인 것 같은데...
+{Medallion_Clue_Dialogue3}
+불가능하지만 나는 이미 그것을 가지고 있습니다.
+{TorchRaw_Name}
+나무 막대
+{TorchRaw_Desc}
+튼튼한 나무 막대기.
+{Torch_Name}
+횃불
+{Torch_Desc}
+내가 직접 만든 횃불.
+{TorchDry_Desc}
+나무 막대기에 걸레를 몇 개 감쌌어요.
+뭔가 부족한 느낌이 드네요...
+{Rags_Name}
+누더기
+{Rags_Desc}
+마른 걸레 몇 개.
+{Oil_Name}
+장식된 병
+{Oil_Desc}
+기이한 그림이 그려진 토기병이다.
+{Oil_Clue}
+뭔가 기름이 가득한 것 같은 냄새가 나네요.
+{Empty_Container_1}
+여기에는 아무것도 없습니다.
+{Empty_Container_2}
+안에는 아무것도 없습니다.
+{Empty_Container_3}
+흥미로운 것은 없습니다.
+{Empty_Container_4}
+가치있는 것은 없습니다.
+{Empty_Container_5}
+그냥 비어 있어요.
+{Wood_Branch_Name}
+마른 장작
+{Wood_Branch_Desc}
+불을 피우는 데 사용할 수 있는 마른 나무.
+{Rib_1}
+사람 갈비뼈
+{Rib_Desc}
+인간의 갈비뼈입니다.
+{Rib_1_Desc}
+시체에서 발견한 인간의 갈비뼈입니다.
+{Grappling_Hook}
+갈고리
+{Grappling_Hook_Desc}
+내가 인간의 뼈로 만든 갈고리입니다.
+{Rope}
+밧줄
+{Rope_Desc}
+긴 밧줄.
+{Rib_12}
+갈비뼈 2개 결합
+{Rib_12_Desc}
+저는 인간의 갈비뼈 두 개를 하나로 묶었습니다.
+
+내 생각에는 그것들이 더 필요할 것 같아요.
+{Rib_123}
+갈비뼈 3개 결합
+{Rib_123_Desc}
+저는 인간의 갈비뼈 세 개를 하나로 묶었습니다.
+
+하나 더 필요해요.
+{Rib_1234}
+갈비뼈 4개 결합
+{Rib_1234_Desc}
+저는 인간의 갈비뼈 네 개를 함께 묶었습니다.
+
+그들은 갈고리처럼 보입니다.
+{H_Remains_1}
+인간의 유해
+{H_Remains_1_Desc}
+한때는 인간이었는데...
+{Old_Scroll}
+낡은 두루마리
+{Ancient_Tablet}
+고대 석판
+{Statue_Name}
+조각상
+{Statue_Woman_Desc}
+여인의 조각상입니다.
+{Statue_Aranya_Name}
+아란야 조각상
+{Statue_Aranya_Desc}
+이야기의 어머니인 아란야(아란야)와 닮았다.
+{Statue_Aranya_Clue}
+"...슬픔에 휩싸인 아란야는 아들에게 이 사원을 지었고 상한 마음으로 죽었습니다."
+{Statue_Aranya_Clue2}
+"...아란야에게는 울 만한 눈물이 남아 있지 않았습니다."
+{Wood_Shard_Name}
+나무 파편
+{Wood_Shard_Desc}
+부러진 나무 조각.
+{Coconut_Name}
+코코넛
+{Coconut_Desc}
+둥글고 가볍습니다.
+{Coconut_Clue}
+내부에는 물이 없습니다. 꽤 오래됐나 봐요.
+{Clay_Name}
+점토
+{Clay_Desc}
+강 근처에서 찾은 가단성 점토입니다.
+{Coconut+Clay_Name}
+코코넛과 점토
+{Coconut+Clay_Desc}
+코코넛 위에 점토를 모델로 만들어 봤습니다.
+{Bowl_Name}
+그릇
+{Bowl_Desc}
+테라코타 그릇이에요.
+{Clay_Mountain_Name}
+조각된 점토산
+{Clay_Mountain_Desc}
+제가 직접 모양을 만들어봤습니다.
+그림 속 산과 꼭 닮았네요.
+{Bowl+Medallion_Name}
+메달이 담긴 그릇
+{Bowl+Medallion_Desc}
+테라코타 그릇 안에 있는 내 메달 복제품.
+{Temple_Wood_Stick_Name}
+나무 막대기
+{Temple_Wood_Stick_Desc}
+가볍지만 튼튼한 나무 막대기.
+
+하지만 불을 피우는 데는 그다지 유용하지 않습니다.
+{Pliers_Name}
+펜치
+{Pliers_Desc}
+무언가를 잘 파악하는 데 유용한 도구입니다.
+{Bones_Name}
+뼈
+{Bones_Desc}
+인간의 뼈.
+{Bowl+Molten_Gold_Name}
+녹은 금이 담긴 그릇
+{Bowl+Molten_Gold_Desc}
+금이 그릇에 녹아버렸습니다.
+
+굳기 전에 서둘러야 해요.
+{Bowl+Gold_Name}
+금 그릇
+{Bowl+Gold_Desc}
+그릇 안에서 금이 식었습니다.
+{Bowl+Shape_Name}
+황금빛 모양의 그릇
+{Bowl+Shape_Desc}
+테라코타 그릇 안의 황금색 모양.
+{Gold_Shape_Name}
+황금빛 모양
+{Gold_Shape_Desc}
+금으로 만든 모양입니다.
+{Lotus_Seeds_Name}
+연꽃 씨앗
+{Lotus_Seeds_Desc}
+이 신성한 꽃의 씨앗은 악령을 쫓아낸다고 합니다.
+{SandPouch_Name}
+모래 주머니
+{SandPouch_Desc}
+사막의 모래가 가득 담긴 주머니.
+{Censer_Plate_Name}
+향로 접시
+{Censer_Plate_Desc}
+호흡할 수 없는 물질을 퍼뜨리는 향로의 일부.
+{Bowl+Sphere_Name}
+흑요석 구체가 담긴 그릇
+{Bowl+Sphere_Desc}
+초보적인 유봉.
+{Bowl+Dust_Name}
+먼지가 쌓인 그릇
+{Bowl+Dust_Desc}
+인간의 뼈가 테라코타 그릇에 분쇄되어 먼지가 되었습니다.
+{ObsidianSphere_Name}
+흑요석 구슬
+{ObsidianSphere_Desc}
+흑요석으로 만든 구체로 매끄럽고 단단합니다.
+{Granade_Cont_Name}
+테라코타 병
+{Granade_Cont_Desc}
+작고 두꺼운 테라코타 플라스크입니다.
+{Granade_Full_Name}
+채워진 테라코타 플라스크
+{Granade_Full_Desc}
+화약이 담긴 테라코타 플라스크.
+{Granade_Full_Clue}
+안에 가루를 발화시킬 뭔가를 추가해야 해요.
+{Granade_Name}
+테라코타 폭탄
+{Granade_Desc}
+수제 폭탄.
+{Gong_Piece_Name}
+부서진 징
+{Gong_Piece_Desc}
+부러진 징 조각.
+{Gong_2Piece_Desc}
+부러진 징 두 조각.
+{Gong_3Piece_Desc}
+부러진 공 세 조각.
+{Gong_Name}
+징
+{Gong_Restored_Desc}
+복원된 공.
+{OiledRags_Name}
+기름 먹인 누더기
+{OiledRags_Desc}
+기름에 흠뻑 젖은 낡은 헝겊.
+{Gunpowder_Name}
+화약 주머니
+{Gunpowder_Desc}
+일종의 가루가 담긴 가방입니다.
+{Gunpowder_Clue}
+가방에 화약이 가득 들어있어요!
+불 가까이에 두지 않도록 주의해야 합니다.
+{Key}
+열쇠
+{Bucket}
+나무 양동이
+{Bucket_Ring}
+금속 고리
+{Bucket_Ring_Desc}
+깨진 양동이 조각이에요.
+{Flag_Name}
+깃발
+{Flag_Desc}
+왕의 문장이 표시된 깃발입니다.
+{SkullCrown_Name}
+왕관 쓴 해골
+{SkullCrown_Desc}
+철제 고리로 장식된 해골입니다.
+{Brooch_Name}
+아심의 브로치
+{Brooch_Desc}
+아란야의 아들의 그림에서 가져온 화려한 브로치입니다.
+{Egg_Name}
+불사조 알
+{Egg_Desc}
+금속으로 만든 무거운 달걀.
+
+피닉스 알인 줄 알았는데...
+{Egg_Clue}
+열 수 있을 것 같은데...어떻게 열릴지 궁금하네요.
+{Phoenix_Name}
+불사조 조각상
+{Phoenix_Desc}
+전설의 봉황을 형상화한 작은 황금 조각상입니다.
+{Lotus_Paste_Name}
+연꽃 씨앗 반죽
+{Lotus_Paste_Desc}
+일부 연꽃 씨앗은 부드럽고 향기로운 페이스트로 분쇄됩니다.
+{Baking_Oil_Name}
+기름병
+{Baking_Oil_Desc}
+내부에 약간의 기름이 들어 있는 장식된 플라스크입니다.
+{Baking_Oil_Clue}
+기름은 향이 좋아 요리에 좋은 재료이다.
+{Bird_Egg_Name}
+새알
+{Bird_Egg_Desc}
+폐허 옥상에서 수집한 새알이에요.
+{Cake_Dough_Name}
+월병 반죽
+{Cake_Dough_Desc}
+기름과 연꽃씨 페이스트가 잘 섞입니다.
+
+아직 계란을 추가해야 해요.
+{Cake_Dough2_Desc}
+월병의 모든 재료가 잘 섞였으면 구울 준비가 되었습니다.
+{Cake_Name}
+월병
+{Cake_Desc}
+월병이 준비되었습니다. 향긋하고 푹신합니다.
+{Chopped_Dates_Name}
+잘게 썬 대추야자
+{Chopped_Dates_Desc}
+나는 대추야자를 잘게 썰었다.
+{Teapot_Name}
+찻주전자
+{Teapot_Desc}
+잘라의 마녀의 찻주전자입니다.
+차를 끓여서 사용하려고 합니다.
+{Teapot_Clue_Water}
+물로 가득 차 있습니다.
+{Teapot_Clue_Dates}
+대추야자를 넣었다.
+{Poison_Name}
+독샘
+{Poison_Desc}
+독을 생성하는 샌디거의 내부 기관.
+{Bell_Name}
+작은 방울
+{Bell_Desc}
+은색으로 울리는 작은 종.
+{Feather_Name}
+깃털
+{Feather_Desc}
+그 깃털은 근처에 있는 어떤 새의 것입니다.
+{Wind_Chimes_1_Name}
+벨이 달린 스틱
+{Wind_Chimes_1_Desc}
+아직 완료되지 않았습니다.
+
+마녀의 바람 소리를 확인해 봐야겠어요
+{Wind_Chimes_2_Name}
+풍경
+{Wind_Chimes_2_Desc}
+내가 직접 만든 바람소리.
+잘라의 마녀는 그것이 악령을 쫓아낼 것이라고 말했습니다.
+{Wind_Chimes_Clue}
+이런 종류의 깃털은 근처에 있는 새의 것이어야 합니다.
+{Tea_Name}
+대추야자차
+{Tea_Desc}
+잃어버린 공주를 위한 따뜻한 대추야자차.
+{Sanctuary_Key}
+성소 열쇠
+{Emerald_Key}
+에메랄드 열쇠
+{Sapphire_Key}
+사파이어 열쇠
+{Red_Key}
+루비 열쇠
+{Opal_Key}
+오팔 열쇠
+{Platter_Name}
+접시
+{Platter_Desc}
+좋은 접시네요.
+{Kohl_Name}
+콜
+{Kohl_Desc}
+콜입니다.
+
+그것으로 눈을 칠할 수도 있지만 더 나은 용도를 찾을 수 있을 것 같아요.
+{Kohl_noBrush_Desc}
+콜입니다.
+
+사용할 브러쉬가 없어요.
+{Brush_Name}
+작은 붓
+{Brush_Desc}
+콜과 함께 자주 사용되는 작은 브러시입니다.
+{Tissue_Name}
+천
+{Tissue_Desc}
+흰색의 아름다운 조직입니다.
+{Tissue_Clue}
+라샤는 흰색 옷을 자주 입곤 했어요. 그녀는 그 색깔을 좋아했습니다.
+{Cloth_Name}
+붉은 천 조각
+{Cloth_Desc}
+그것은 과거의 나에게서 온 붉은 천 조각이다.
+{Missing_Gem}
+반사되는 보석
+{Missing_Gem_Desc}
+다이아몬드 컷팅이 되어 빛나는 보석입니다.
+{Missing_Gem_Clue}
+그 속에 비친 내 모습을 볼 수 있어요.
+{Shield_Name}
+방패
+{Shield_Desc}
+오래된 방패입니다.
+{Doll_Small_Name}
+작은 인형
+{Doll_Small_Desc}
+작은 나무 인형이에요.
+{Doll_Small_Clue}
+손 위치가 이상하네요. 그녀가 뭔가를 향해 손을 뻗고 있는 것 같습니다.
+{Doll_Name}
+인형
+{Doll_Desc}
+나무 인형이에요.
+{Doll_Small_Dressed_Name}
+옷 입힌 작은 인형
+{Doll_Small_Dressed_Desc}
+작은 인형에게 옷을 입혔어요.
+하얀 옷을 입은 그녀는 나에게 라샤를 생각나게 한다.
+{Doll_Dressed_Name}
+옷 입힌 인형
+{Doll_Dressed_Desc}
+인형에게 옷을 입혔어요.
+이렇게 입으니 좀 닮았네요.
+{Dolls_Name}
+나무 인형 두 개
+{Dolls_Desc}
+인형들이 손을 잡고 있어요.
+{Dolls_Complete_Name}
+나와 라샤의 인형
+{Dolls_Complete_Desc}
+얼굴이 그려져 있어서 나와 라샤를 꼭 닮았네요.
+{Silver_Key}
+은 열쇠

@@ -1,0 +1,17 @@
+{RECORD}
+{Desert}
+사막
+{Desert2}
+작은 오아시스
+{Desert2_Night}
+그날 밤...
+{Caves}
+동굴
+{TempleEntrance}
+사원 입구
+{Temple}
+아란야 사원
+{Jala}
+잘라의 오아시스
+{Palace}
+달의 궁전

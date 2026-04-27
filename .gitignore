@@ -6,6 +6,8 @@
 # Local Korean work exports can be selectively added later
 /working/tmp/
 /working/cache/
+/working/ko/ko_segments.tsv
+/working/ko/translation_cache.json
 
 # Original game files must never be committed
 Mirage7.exe
