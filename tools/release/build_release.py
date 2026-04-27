@@ -111,7 +111,8 @@ def write_docs(package_dir: Path) -> None:
 
 복원 방법
 - Mirage7KoreanPatch.exe --restore
-- 또는 게임 폴더 안의 _ko_patch_backup 폴더에서 최신 백업을 수동 복원할 수 있습니다.
+- 설치 기록에 남은 원본 백업으로만 복원합니다.
+- 원본으로 완전히 되돌아가지 않으면 Steam에서 파일 무결성 검사를 실행하세요.
 
 주의
 - 이 배포본은 원본 게임 파일을 포함하지 않습니다.

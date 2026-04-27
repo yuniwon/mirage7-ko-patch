@@ -240,35 +240,32 @@ def write_patch_marker(game_root: Path, changed: list[dict[str, object]], instal
 
 
 def restore_latest_backup(game_root: Path) -> None:
-    backup_parent = game_root / "_ko_patch_backup"
-    if not backup_parent.exists():
-        raise SystemExit("복원할 백업 폴더가 없습니다.")
-    backups = sorted([p for p in backup_parent.iterdir() if p.is_dir()], reverse=True)
-    if not backups:
-        raise SystemExit("복원할 백업 폴더가 없습니다.")
-    latest = backups[0]
-    manifest_path = latest / "patch_manifest.json"
-    if not manifest_path.exists():
-        raise SystemExit(f"백업 매니페스트가 없습니다: {manifest_path}")
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    for row in manifest:
+    marker_path = game_root / PATCH_MARKER
+    if not marker_path.exists():
+        raise SystemExit("한국어 패치 설치 기록이 없습니다. 복원 대신 Steam 파일 무결성 검사를 사용해주세요.")
+
+    marker = json.loads(marker_path.read_text(encoding="utf-8"))
+    changed_files = marker.get("changed_files") or []
+    if not changed_files:
+        print("복원할 원본 TextAsset 백업 기록이 없습니다.")
+        print("현재 설치는 이미 패치된 파일 위에 런타임 파일만 다시 설치된 상태로 보입니다.")
+        print("게임 원본으로 완전히 되돌리려면 Steam에서 파일 무결성 검사를 실행해주세요.")
+        return
+
+    for row in changed_files:
         source = Path(row["backup"])
         target = Path(row["file"])
         if source.exists():
             shutil.copy2(source, target)
+        else:
+            raise SystemExit(f"백업 파일이 없습니다: {source}")
 
-    marker_path = game_root / PATCH_MARKER
-    if marker_path.exists():
-        try:
-            marker = json.loads(marker_path.read_text(encoding="utf-8"))
-            for file_name in marker.get("installed_files", []):
-                path = Path(file_name)
-                if path.name.startswith("Mirage7") and path.exists():
-                    path.unlink()
-        except Exception:
-            pass
-        marker_path.unlink(missing_ok=True)
-    print(f"복원 완료: {latest}")
+    for file_name in marker.get("installed_files", []):
+        path = Path(file_name)
+        if path.name.startswith("Mirage7") and path.exists():
+            path.unlink()
+    marker_path.unlink(missing_ok=True)
+    print("복원 완료.")
 
 
 def install(args: argparse.Namespace) -> None:
