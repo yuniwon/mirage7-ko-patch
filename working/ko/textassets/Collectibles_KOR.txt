@@ -54,11 +54,11 @@
 {Sling_Name}
 새총
 {Sling_Desc}
-내가 직접 만든 새총.
+내가 직접 만든 새총이다.
 {Flint_Name}
 부싯돌
 {Flint_Desc}
-부싯돌.
+부싯돌이다.
 {Flint_Clue}
 쇠붙이에 부딪치면 불꽃을 일으킬 수 있다.
 {FlintAnDSteel_Name}
@@ -68,7 +68,7 @@
 {Dates_Name}
 대추야자
 {Dates_Desc}
-맛있는 대추야자.
+맛있는 대추야자다.
 {SlingStone_Name}
 돌멩이
 {SlingStone_Desc}
@@ -92,18 +92,18 @@
 {TorchRaw_Name}
 나무 막대
 {TorchRaw_Desc}
-튼튼한 나무 막대기.
+튼튼한 나무 막대기다.
 {Torch_Name}
 횃불
 {Torch_Desc}
-내가 직접 만든 횃불.
+내가 직접 만든 횃불이다.
 {TorchDry_Desc}
 나무 막대기에 누더기를 몇 겹 감쌌다.
 아직 뭔가 부족하다...
 {Rags_Name}
-누더기
+헝겊 조각
 {Rags_Desc}
-마른 걸레 몇 개.
+마른 헝겊 몇 장이다.
 {Oil_Name}
 장식된 병
 {Oil_Desc}
@@ -137,7 +137,7 @@
 {Rope}
 밧줄
 {Rope_Desc}
-긴 밧줄.
+긴 밧줄이다.
 {Rib_12}
 묶은 갈비뼈 두 개
 {Rib_12_Desc}
@@ -159,7 +159,7 @@
 {H_Remains_1}
 인간의 유해
 {H_Remains_1_Desc}
-한때는 인간이었는데...
+한때는 인간이었겠지...
 {Old_Scroll}
 낡은 두루마리
 {Ancient_Tablet}
@@ -179,7 +179,7 @@
 {Wood_Shard_Name}
 나무 파편
 {Wood_Shard_Desc}
-부러진 나무 조각.
+부러진 나무 조각이다.
 {Coconut_Name}
 코코넛
 {Coconut_Desc}
@@ -199,14 +199,14 @@
 {Bowl_Desc}
 테라코타 그릇이다.
 {Clay_Mountain_Name}
-조각된 점토산
+빚어 만든 점토 산
 {Clay_Mountain_Desc}
 직접 빚어냈다.
 그림 속 산과 꼭 닮았다.
 {Bowl+Medallion_Name}
 메달이 담긴 그릇
 {Bowl+Medallion_Desc}
-테라코타 그릇 안에 있는 내 메달 복제품.
+테라코타 그릇 안에 담긴 내 메달 복제품이다.
 {Temple_Wood_Stick_Name}
 나무 막대기
 {Temple_Wood_Stick_Desc}
@@ -220,7 +220,7 @@
 {Bones_Name}
 뼈
 {Bones_Desc}
-인간의 뼈.
+인간의 뼈다.
 {Bowl+Molten_Gold_Name}
 녹은 금이 담긴 그릇
 {Bowl+Molten_Gold_Desc}
@@ -228,15 +228,15 @@
 
 굳기 전에 서둘러야 한다.
 {Bowl+Gold_Name}
-금 그릇
+금이 담긴 그릇
 {Bowl+Gold_Desc}
 그릇 안에서 금이 식어 굳었다.
 {Bowl+Shape_Name}
 황금 형상이 담긴 그릇
 {Bowl+Shape_Desc}
-테라코타 그릇 안의 황금색 모양.
+테라코타 그릇 안에 담긴 황금 형상이다.
 {Gold_Shape_Name}
-황금빛 모양
+황금 형상
 {Gold_Shape_Desc}
 금으로 만든 모양이다.
 {Lotus_Seeds_Name}
@@ -246,19 +246,19 @@
 {SandPouch_Name}
 모래 주머니
 {SandPouch_Desc}
-사막의 모래가 가득 담긴 주머니.
+사막의 모래가 가득 담긴 주머니다.
 {Censer_Plate_Name}
-향로 접시
+향로 받침
 {Censer_Plate_Desc}
-숨을 막히게 하는 물질을 퍼뜨리는 향로의 일부.
+숨을 막히게 하는 물질을 퍼뜨리는 향로 부품이다.
 {Bowl+Sphere_Name}
 흑요석 구체가 담긴 그릇
 {Bowl+Sphere_Desc}
 조잡한 절굿공이다.
 {Bowl+Dust_Name}
-먼지가 쌓인 그릇
+가루가 담긴 그릇
 {Bowl+Dust_Desc}
-테라코타 그릇 안에서 사람의 뼈가 가루가 되었다.
+테라코타 그릇 안에서 사람의 뼈를 갈아 만든 가루다.
 {ObsidianSphere_Name}
 흑요석 구슬
 {ObsidianSphere_Desc}
@@ -270,35 +270,35 @@
 {Granade_Full_Name}
 화약이 든 테라코타 병
 {Granade_Full_Desc}
-화약이 든 테라코타 병.
+화약이 든 테라코타 병이다.
 {Granade_Full_Clue}
 안의 화약에 불을 붙일 뭔가를 넣어야 한다.
 {Granade_Name}
 테라코타 폭탄
 {Granade_Desc}
-수제 폭탄.
+직접 만든 폭탄이다.
 {Gong_Piece_Name}
 부서진 징
 {Gong_Piece_Desc}
-부러진 징 조각.
+깨진 징 조각이다.
 {Gong_2Piece_Desc}
-부러진 징 두 조각.
+깨진 징 두 조각이다.
 {Gong_3Piece_Desc}
-부러진 징 세 조각.
+깨진 징 세 조각이다.
 {Gong_Name}
 징
 {Gong_Restored_Desc}
-복원된 징.
+다시 맞춘 징이다.
 {OiledRags_Name}
-기름 먹인 누더기
+기름 먹인 헝겊
 {OiledRags_Desc}
-기름에 흠뻑 젖은 낡은 헝겊.
+기름에 흠뻑 젖은 낡은 헝겊이다.
 {Gunpowder_Name}
 화약 주머니
 {Gunpowder_Desc}
-정체 모를 가루가 담긴 가방이다.
+정체 모를 가루가 담긴 주머니다.
 {Gunpowder_Clue}
-가방 안에 화약이 가득하다!
+주머니 안에 화약이 가득하다!
 불 가까이에 가져가지 않도록 조심해야 한다.
 {Key}
 열쇠
@@ -341,7 +341,7 @@
 {Baking_Oil_Desc}
 기름이 조금 들어 있는 장식 병이다.
 {Baking_Oil_Clue}
-기름은 향이 좋아 요리에 좋은 재료이다.
+향이 좋은 기름이다. 요리 재료로도 괜찮겠다.
 {Bird_Egg_Name}
 새알
 {Bird_Egg_Desc}
@@ -374,11 +374,11 @@
 {Poison_Name}
 독샘
 {Poison_Desc}
-독을 생성하는 샌디거의 내부 기관.
+독을 만들어내는 샌디거의 내부 기관이다.
 {Bell_Name}
 작은 방울
 {Bell_Desc}
-맑은 은빛 소리가 나는 작은 종.
+맑은 은빛 소리가 나는 작은 방울이다.
 {Feather_Name}
 깃털
 {Feather_Desc}
@@ -399,7 +399,7 @@
 {Tea_Name}
 대추야자차
 {Tea_Desc}
-잃어버린 공주를 위한 따뜻한 대추야자차.
+잃어버린 공주에게 올릴 따뜻한 대추야자차다.
 {Sanctuary_Key}
 성소 열쇠
 {Emerald_Key}
@@ -459,12 +459,12 @@
 {Doll_Desc}
 나무 인형이다.
 {Doll_Small_Dressed_Name}
-옷 입힌 작은 인형
+옷 입은 작은 인형
 {Doll_Small_Dressed_Desc}
 작은 인형에게 옷을 입혔다.
 하얀 옷을 입히니 라샤가 떠오른다.
 {Doll_Dressed_Name}
-옷 입힌 인형
+옷 입은 인형
 {Doll_Dressed_Desc}
 인형에게 옷을 입혔다.
 이렇게 입히니 조금 나를 닮았다.

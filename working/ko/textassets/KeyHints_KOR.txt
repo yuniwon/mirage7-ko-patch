@@ -16,7 +16,7 @@
 {Key_Roll}
 구르기
 {Key_Sliding}
-미끄러지지
+미끄러지기
 {Key_Drink}
 마시기
 {Key_Inventory}

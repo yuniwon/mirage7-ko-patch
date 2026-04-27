@@ -1,10 +1,10 @@
 {RECORD}
 {Campfire_Desert}
-어젯밤에 준비한 캠프파이어인데...
+어젯밤에 준비한 모닥불인데...
 {Campfire_Desert2}
 ...지금은 꺼졌어.
 {Campfire_Desert_Short}
-내 캠프파이어야.
+내 모닥불이야.
 {Tent_Desert}
 어제 여기서 이 텐트를 발견했어. 누군가 세워둔 게 분명해.
 {Tent_Desert_Short}
@@ -28,13 +28,13 @@
 {Temple_Door_short}
 문이 닫혀 있다.
 {Temple_Heart}
-바닥이 하트 모양으로 조각되어 있다.
+바닥에 심장 모양이 새겨져 있다.
 {Temple_Mountain}
-바닥이 산 모양으로 조각되어 있다.
+바닥에 산 모양이 새겨져 있다.
 {Temple_Moon}
 바닥에 달 모양이 새겨져 있다.
 {Temple_Tear}
-바닥이 눈물 모양으로 조각되어 있다.
+바닥에 눈물 모양이 새겨져 있다.
 {Temple_Fire_Wood}
 불이 꺼졌다. 새 장작이 필요해.
 {Temple_Clay_Tracks}

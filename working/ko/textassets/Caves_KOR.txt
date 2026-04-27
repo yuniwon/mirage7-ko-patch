@@ -8,19 +8,19 @@
 {Start_4}
 탈출구를 찾아보자!
 {First_Skeleton}
-같은 옷을 입은 또 다른 죽은 순례자.
+같은 옷을 입은 순례자의 시체야.
 {Skeleton_Virtual}
 또 그 기이한 빛이야!
 {Webs}
 어떤 생물이 이렇게 큰 거미줄을 칠 수 있지?
 {Webs_can_burn}
-이 거미줄은 탈 수도 있을 것 같은데...
+이 거미줄에는 불이 붙을 것도 같은데...
 {Boat_Examine_1}
 저 배가 이 동굴에서 나갈 유일한 길일지도 몰라.
 {Boat_Examine_Short}
 저 배까지 가야 해.
 {Boat_Pole_Examine_1}
-배는 이 기둥에 정박해 있었던 것 같은데...
+배가 이 기둥에 묶여 있었던 것 같은데...
 {Boat_Pole_Examine_2}
 밧줄이 썩어버린 모양이야.
 {EndDialogue_1}
