@@ -93,7 +93,7 @@
 {SpiderBomb_Desc}
 폭발하는 고치를 피하거나 <style=Important>구르기</style>로 빠져나옵니다.
 {Jiji_Carring_Item_Name}
-입이 가득 참
+물고 있는 중
 {Jiji_Carring_Item_Desc}
 지지는 물건을 물고 있는 동안 혀를 사용할 수 없습니다.
 {Burning_Name}

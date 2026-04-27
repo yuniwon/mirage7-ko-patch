@@ -1,6 +1,6 @@
 # Mirage 7 Korean Translation Work Status
 
-Updated: 2026-04-27, polishing pass 4
+Updated: 2026-04-27, polishing pass 5
 
 ## Current State
 
@@ -10,7 +10,7 @@ Updated: 2026-04-27, polishing pass 4
 - Generated Korean TextAsset files: 32
 - Segment rows processed: 1106
 - Structural QA result: 0 issues in `qa/translation_issues.tsv`
-- Polishing passes 1-4: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, and remaining machine-translation residue in core item/exploration text.
+- Polishing passes 1-5: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, remaining machine-translation residue in core item/exploration text, and Korean gamer persona review findings.
 
 This is a complete pre-injection Korean working set. It has not yet been injected into the game bundle and has not been checked in-game.
 
@@ -46,6 +46,7 @@ High-impact areas received manual polish:
 - core inventory/item descriptions
 - hybrid narration and major objective text
 - residual machine-translation terms such as `입니다/이에요` in item descriptions, duplicate names, and overly literal object labels
+- Korean gamer persona feedback items recorded in `qa/gamer_persona_feedback_20260427.md`
 
 Lower-risk environmental lines and some secondary object descriptions are still machine-assisted with deterministic post-edits. These should be reviewed during playtest by screenshot and scene context rather than line-by-line before injection.
 

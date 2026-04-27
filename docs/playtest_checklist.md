@@ -34,6 +34,14 @@ For every issue, capture:
 - expected meaning if obvious
 - whether it blocks progress
 
+## Gamer Persona Review Focus
+
+- Check palace and temple inscriptions for split quotes or awkward line breaks.
+- Check inventory names and short status labels: `반사 보석`, `묶은 갈비뼈 두 개`, `황금 형상이 담긴 그릇`, `물고 있는 중`.
+- Check final Hybrid scene terms in motion: `시뮬레이션`, `업로드`, `구조`, `장벽`.
+- Check whether `천상의 찬터`, `물잎풀`, `도마뱀 눈`, and `지하 본능` make sense with their icons and controls.
+- Check tutorial button guidance against actual keyboard/controller button prompts.
+
 ## Issue Categories
 
 - `font_missing`: tofu boxes, missing glyphs, bad fallback
