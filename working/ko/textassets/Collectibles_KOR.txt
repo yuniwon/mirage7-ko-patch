@@ -250,7 +250,7 @@
 {Censer_Plate_Name}
 향로 접시
 {Censer_Plate_Desc}
-호흡할 수 없는 물질을 퍼뜨리는 향로의 일부.
+숨을 막히게 하는 물질을 퍼뜨리는 향로의 일부.
 {Bowl+Sphere_Name}
 흑요석 구체가 담긴 그릇
 {Bowl+Sphere_Desc}
@@ -378,7 +378,7 @@
 {Bell_Name}
 작은 방울
 {Bell_Desc}
-은색으로 울리는 작은 종.
+맑은 은빛 소리가 나는 작은 종.
 {Feather_Name}
 깃털
 {Feather_Desc}
