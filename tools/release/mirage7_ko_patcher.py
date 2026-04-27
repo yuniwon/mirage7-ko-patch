@@ -18,7 +18,7 @@ from pathlib import Path
 import UnityPy
 
 
-PATCH_VERSION = "0.1.0-playtest.2"
+PATCH_VERSION = "1.0.0"
 PATCH_MARKER = "_mirage7_ko_patch_manifest.json"
 STEAM_APP_ID = "2325180"
 CUSTOM_PLUGIN_NAMES = {

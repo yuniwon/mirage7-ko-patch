@@ -13,7 +13,7 @@ import zipfile
 from pathlib import Path
 
 
-VERSION = "0.1.0-playtest.2"
+VERSION = "1.0.0"
 PACKAGE_NAME = f"Mirage7KoreanPatch-v{VERSION}"
 PLUGIN_NAMES = [
     "Mirage7AddressablesCrcBypass.dll",
