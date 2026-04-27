@@ -14,11 +14,12 @@ python tools\release\build_release.py --game-root "C:\Games\Mirage 7"
 
 Output:
 
-- `release\Mirage7KoreanPatch-v0.1.0-playtest.1.zip`
+- `release\Mirage7KoreanPatch-v0.1.0-playtest.2.zip`
 
 Package contents:
 
 - `Mirage7KoreanPatch.exe`
+- GUI install/restore flow for double-click users
 - Korean TextAsset payload
 - BepInEx runtime files needed by Mirage 7
 - `Mirage7AddressablesCrcBypass.dll`

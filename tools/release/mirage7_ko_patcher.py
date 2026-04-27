@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import sys
 import time
@@ -17,8 +18,16 @@ from pathlib import Path
 import UnityPy
 
 
-PATCH_VERSION = "0.1.0-playtest.1"
+PATCH_VERSION = "0.1.0-playtest.2"
 PATCH_MARKER = "_mirage7_ko_patch_manifest.json"
+STEAM_APP_ID = "2325180"
+CUSTOM_PLUGIN_NAMES = {
+    "Mirage7AddressablesCrcBypass.dll",
+    "Mirage7KoreanFontFallback.dll",
+    "Mirage7RuntimeTextReplacer.dll",
+    "Mirage7RuntimeTextReplacer.dll.disabled",
+    "Mirage7TextProbe.dll",
+}
 
 
 def configure_console() -> None:
@@ -125,19 +134,71 @@ def validate_game_root(path: Path) -> Path:
     return root
 
 
-def detect_game_root(raw: str | None) -> Path:
-    if raw:
-        return validate_game_root(Path(raw.strip('"')))
+def parse_steam_value(text: str, key: str) -> str | None:
+    match = re.search(rf'"{re.escape(key)}"\s+"([^"]+)"', text, flags=re.IGNORECASE)
+    return match.group(1) if match else None
 
+
+def steam_library_paths() -> list[Path]:
+    steam_roots = [
+        Path(r"C:\Program Files (x86)\Steam"),
+        Path(r"C:\Program Files\Steam"),
+    ]
+    libraries: list[Path] = []
+    for steam_root in steam_roots:
+        if (steam_root / "steamapps").exists():
+            libraries.append(steam_root)
+        libraryfolders = steam_root / "steamapps" / "libraryfolders.vdf"
+        if not libraryfolders.exists():
+            continue
+        text = libraryfolders.read_text(encoding="utf-8", errors="ignore")
+        for match in re.finditer(r'"path"\s+"([^"]+)"', text, flags=re.IGNORECASE):
+            libraries.append(Path(match.group(1).replace("\\\\", "\\")))
+
+    unique: list[Path] = []
+    seen: set[str] = set()
+    for path in libraries:
+        resolved = str(path)
+        if resolved.lower() not in seen:
+            seen.add(resolved.lower())
+            unique.append(path)
+    return unique
+
+
+def discover_game_roots() -> list[Path]:
     candidates = [
         Path.cwd(),
         Path(r"C:\Games\Mirage 7"),
         Path(r"C:\Program Files (x86)\Steam\steamapps\common\Mirage 7"),
         Path(r"C:\Program Files\Steam\steamapps\common\Mirage 7"),
     ]
+    for library in steam_library_paths():
+        manifest = library / "steamapps" / f"appmanifest_{STEAM_APP_ID}.acf"
+        if manifest.exists():
+            text = manifest.read_text(encoding="utf-8", errors="ignore")
+            installdir = parse_steam_value(text, "installdir") or "Mirage 7"
+            candidates.append(library / "steamapps" / "common" / installdir)
+        candidates.append(library / "steamapps" / "common" / "Mirage 7")
+
+    roots: list[Path] = []
+    seen: set[str] = set()
     for candidate in candidates:
         if (candidate / "Mirage7.exe").exists() and (candidate / "Mirage7_Data").exists():
-            return candidate.resolve()
+            root = candidate.resolve()
+            key = str(root).lower()
+            if key not in seen:
+                seen.add(key)
+                roots.append(root)
+    return roots
+
+
+def detect_game_root(raw: str | None) -> Path:
+    if raw:
+        return validate_game_root(Path(raw.strip('"')))
+
+    roots = discover_game_roots()
+    if roots:
+        return roots[0]
 
     print("Mirage 7 설치 폴더를 찾지 못했습니다.")
     user_input = input(r"게임 폴더 경로를 입력하세요. 예: C:\Games\Mirage 7 > ").strip()
@@ -262,7 +323,9 @@ def restore_latest_backup(game_root: Path) -> None:
 
     for file_name in marker.get("installed_files", []):
         path = Path(file_name)
-        if path.name.startswith("Mirage7") and path.exists():
+        if not path.exists():
+            continue
+        if path.name in CUSTOM_PLUGIN_NAMES or path.name in {"winhttp.dll", "doorstop_config.ini"}:
             path.unlink()
     marker_path.unlink(missing_ok=True)
     print("복원 완료.")
@@ -297,12 +360,158 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     configure_console()
+    if len(sys.argv) == 1:
+        return run_gui()
     args = parse_args()
     game_root = detect_game_root(args.game_root) if args.restore else None
     if args.restore:
         restore_latest_backup(game_root)
     else:
         install(args)
+    return 0
+
+
+def run_gui() -> int:
+    import threading
+    import traceback
+    import tkinter as tk
+    from tkinter import filedialog, messagebox, scrolledtext
+
+    root = tk.Tk()
+    root.title(f"Mirage 7 한국어 패치 v{PATCH_VERSION}")
+    root.geometry("700x500")
+    root.minsize(620, 430)
+
+    detected = discover_game_roots()
+    path_var = tk.StringVar(value=str(detected[0]) if detected else "")
+    status_var = tk.StringVar(
+        value="Mirage 7 설치 폴더를 확인한 뒤 설치 또는 복원을 누르세요."
+        if detected
+        else "Mirage 7 설치 폴더를 찾지 못했습니다. 찾아보기로 게임 폴더를 선택하세요."
+    )
+
+    frame = tk.Frame(root, padx=18, pady=16)
+    frame.pack(fill=tk.BOTH, expand=True)
+
+    title = tk.Label(frame, text="Mirage 7 한국어 패치", font=("Malgun Gothic", 16, "bold"))
+    title.pack(anchor="w")
+    subtitle = tk.Label(
+        frame,
+        text="원본 게임 파일은 배포본에 포함하지 않으며, 설치 시 로컬 파일을 백업한 뒤 패치합니다.",
+        font=("Malgun Gothic", 9),
+        fg="#444444",
+    )
+    subtitle.pack(anchor="w", pady=(2, 14))
+
+    path_row = tk.Frame(frame)
+    path_row.pack(fill=tk.X)
+    tk.Label(path_row, text="게임 폴더", font=("Malgun Gothic", 10)).pack(anchor="w")
+    entry_row = tk.Frame(frame)
+    entry_row.pack(fill=tk.X, pady=(4, 12))
+    path_entry = tk.Entry(entry_row, textvariable=path_var, font=("Malgun Gothic", 10))
+    path_entry.pack(side=tk.LEFT, fill=tk.X, expand=True)
+
+    def browse() -> None:
+        selected = filedialog.askdirectory(title="Mirage 7 설치 폴더 선택")
+        if selected:
+            path_var.set(selected)
+
+    tk.Button(entry_row, text="찾아보기", command=browse, width=10).pack(side=tk.LEFT, padx=(8, 0))
+
+    button_row = tk.Frame(frame)
+    button_row.pack(fill=tk.X, pady=(0, 10))
+
+    log = scrolledtext.ScrolledText(frame, height=12, font=("Consolas", 9), wrap=tk.WORD)
+    log.pack(fill=tk.BOTH, expand=True)
+    log.insert(tk.END, "대기 중입니다.\n")
+    log.configure(state=tk.DISABLED)
+
+    def append(message: str) -> None:
+        log.configure(state=tk.NORMAL)
+        log.insert(tk.END, message.rstrip() + "\n")
+        log.see(tk.END)
+        log.configure(state=tk.DISABLED)
+
+    def ui_call(func, *args) -> None:
+        root.after(0, lambda: func(*args))
+
+    def set_busy(busy: bool) -> None:
+        install_button.configure(state=tk.DISABLED if busy else tk.NORMAL)
+        restore_button.configure(state=tk.DISABLED if busy else tk.NORMAL)
+        browse_button_state = tk.DISABLED if busy else tk.NORMAL
+        for child in entry_row.winfo_children():
+            if isinstance(child, tk.Button):
+                child.configure(state=browse_button_state)
+
+    def run_task(name: str, task) -> None:
+        def worker() -> None:
+            try:
+                ui_call(set_busy, True)
+                ui_call(status_var.set, f"{name} 진행 중...")
+                ui_call(append, f"[{name}] 시작")
+                task()
+                ui_call(status_var.set, f"{name} 완료")
+                ui_call(append, f"[{name}] 완료")
+                ui_call(messagebox.showinfo, "완료", f"{name}이 완료되었습니다.\n게임을 완전히 종료한 뒤 다시 실행하세요.")
+            except SystemExit as exc:
+                text = str(exc) or "작업이 중단되었습니다."
+                ui_call(status_var.set, "작업 실패")
+                ui_call(append, "[오류] " + text)
+                ui_call(messagebox.showerror, "오류", text)
+            except Exception:
+                detail = traceback.format_exc()
+                ui_call(status_var.set, "작업 실패")
+                ui_call(append, detail)
+                ui_call(messagebox.showerror, "오류", "작업 중 오류가 발생했습니다. 아래 로그를 확인하세요.")
+            finally:
+                ui_call(set_busy, False)
+
+        threading.Thread(target=worker, daemon=True).start()
+
+    def selected_root(raw: str) -> Path:
+        return validate_game_root(Path(raw.strip().strip('"')))
+
+    def gui_install(raw_path: str) -> None:
+        payload_dir = find_payload_dir()
+        game_root = selected_root(raw_path)
+        ui_call(append, f"대상 게임 폴더: {game_root}")
+        installed_files = install_runtime(payload_dir, game_root)
+        ui_call(append, f"런타임 설치 파일: {len(installed_files)}개")
+        changed, already_current = patch_game_text(payload_dir, game_root)
+        if changed or not (game_root / PATCH_MARKER).exists():
+            write_patch_marker(game_root, changed, installed_files)
+        if changed:
+            ui_call(append, f"한국어 패치 적용 완료. 변경 파일: {len(changed)}개")
+        else:
+            ui_call(append, f"이미 최신 한국어 패치가 적용되어 있습니다. 확인 파일: {already_current}개")
+
+    def gui_restore(raw_path: str) -> None:
+        game_root = selected_root(raw_path)
+        ui_call(append, f"대상 게임 폴더: {game_root}")
+        restore_latest_backup(game_root)
+        ui_call(append, "복원 기록 처리가 끝났습니다.")
+
+    install_button = tk.Button(
+        button_row,
+        text="한국어 패치 설치",
+        command=lambda: run_task("한국어 패치 설치", lambda: gui_install(path_var.get())),
+        height=2,
+        width=18,
+    )
+    install_button.pack(side=tk.LEFT)
+    restore_button = tk.Button(
+        button_row,
+        text="원본 복원",
+        command=lambda: run_task("원본 복원", lambda: gui_restore(path_var.get())),
+        height=2,
+        width=14,
+    )
+    restore_button.pack(side=tk.LEFT, padx=(8, 0))
+
+    status = tk.Label(frame, textvariable=status_var, anchor="w", font=("Malgun Gothic", 9), fg="#333333")
+    status.pack(fill=tk.X, pady=(10, 0))
+
+    root.mainloop()
     return 0
 
 

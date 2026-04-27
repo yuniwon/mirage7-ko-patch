@@ -13,7 +13,7 @@ import zipfile
 from pathlib import Path
 
 
-VERSION = "0.1.0-playtest.1"
+VERSION = "0.1.0-playtest.2"
 PACKAGE_NAME = f"Mirage7KoreanPatch-v{VERSION}"
 PLUGIN_NAMES = [
     "Mirage7AddressablesCrcBypass.dll",
@@ -25,11 +25,19 @@ def repo_root() -> Path:
     return Path(__file__).resolve().parents[2]
 
 
+def existing_source(path: Path) -> Path:
+    if path.exists():
+        return path
+    manual_restore_backup = Path(str(path) + ".manualrestorebak")
+    if manual_restore_backup.exists():
+        return manual_restore_backup
+    raise SystemExit(f"Missing required file: {path}")
+
+
 def copy_file(src: Path, dst: Path) -> None:
-    if not src.exists():
-        raise SystemExit(f"Missing required file: {src}")
+    source = existing_source(src)
     dst.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(src, dst)
+    shutil.copy2(source, dst)
 
 
 def copy_tree(src: Path, dst: Path) -> None:
@@ -105,13 +113,14 @@ def write_docs(package_dir: Path) -> None:
 설치 방법
 1. ZIP 압축을 아무 폴더에 풉니다.
 2. Mirage7KoreanPatch.exe를 실행합니다.
-3. 설치기가 게임 폴더를 자동으로 찾지 못하면 Mirage 7 설치 폴더를 입력합니다.
+3. 게임 폴더가 자동으로 잡히지 않으면 [찾아보기]로 Mirage 7 설치 폴더를 선택합니다.
    예: C:\\Games\\Mirage 7
-4. 게임을 완전히 종료한 뒤 다시 실행합니다.
+4. [한국어 패치 설치]를 누릅니다.
+5. 게임을 완전히 종료한 뒤 다시 실행합니다.
 
 복원 방법
-- Mirage7KoreanPatch.exe --restore
-- 설치 기록에 남은 원본 백업으로만 복원합니다.
+- Mirage7KoreanPatch.exe를 실행한 뒤 [원본 복원]을 누릅니다.
+- 복원은 이 설치기가 패치할 때 남긴 원본 백업으로만 동작합니다.
 - 원본으로 완전히 되돌아가지 않으면 Steam에서 파일 무결성 검사를 실행하세요.
 
 주의
@@ -119,6 +128,7 @@ def write_docs(package_dir: Path) -> None:
 - 설치 시 사용자의 로컬 Mirage 7 파일을 백업한 뒤 TextAsset만 패치합니다.
 - 한글 표시를 위해 BepInEx 런타임과 한국어 폰트 플러그인을 함께 설치합니다.
 - Lore 탭에 같은 항목이 반복 표시되는 문제는 현재 원본 UI 갱신 버그로 기록되어 있습니다.
+- 명령줄에 익숙한 사용자는 `Mirage7KoreanPatch.exe "게임 폴더"` 또는 `Mirage7KoreanPatch.exe --restore "게임 폴더"` 형식도 사용할 수 있습니다.
 """,
     )
     write_text(package_dir / "VERSION.txt", VERSION + "\n")
