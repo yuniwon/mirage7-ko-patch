@@ -10,7 +10,7 @@ Local apply state:
 - Bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
 - Font fallback log after launch: `C:\Games\Mirage 7\BepInEx\LogOutput.log`
 - CRC bypass plugin: `C:\Games\Mirage 7\BepInEx\plugins\Mirage7AddressablesCrcBypass.dll`
-- Runtime text replacer plugin: `C:\Games\Mirage 7\BepInEx\plugins\Mirage7RuntimeTextReplacer.dll`
+- Runtime text replacer plugin: disabled as `C:\Games\Mirage 7\BepInEx\plugins\Mirage7RuntimeTextReplacer.dll.disabled` for direct asset-patch verification.
 - Font plugin: `C:\Games\Mirage 7\BepInEx\plugins\Mirage7KoreanFontFallback.dll`
 - Runtime text map: `C:\Games\Mirage 7\BepInEx\config\Mirage7KoreanTextMap.tsv`
 

@@ -13,7 +13,7 @@ Updated: 2026-04-27, in-game playtest apply 1
 - In-game test install: applied to `C:\Games\Mirage 7` by replacing the duplicated `*_ENG` TextAssets in 13 Addressables bundles with the Korean working text.
 - Original bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
 - Catalog handling: `catalog.json` is restored to the original file. CRC validation is bypassed at runtime by `Mirage7AddressablesCrcBypass.dll`, which patches Addressables `AssetBundleRequestOptions.Crc` to return `0`.
-- Runtime text support: `Mirage7RuntimeTextReplacer.dll` is installed and reads `BepInEx\config\Mirage7KoreanTextMap.tsv` to replace visible TMP text that still appears in English.
+- Runtime text support: `Mirage7RuntimeTextReplacer.dll` is currently disabled as `Mirage7RuntimeTextReplacer.dll.disabled` so direct bundle/TextAsset patch coverage can be verified without visible-text interception.
 - Font support: BepInEx 5 x86 is installed and `Mirage7KoreanFontFallback.dll` is active with guarded TMP fallback creation from Windows Korean fonts.
 - Polishing passes 1-5: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, remaining machine-translation residue in core item/exploration text, and Korean gamer persona review findings.
 
