@@ -5,6 +5,7 @@ using System.IO;
 using BepInEx;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace Mirage7KoreanPatch
 {
@@ -12,6 +13,7 @@ namespace Mirage7KoreanPatch
     public sealed class Mirage7RuntimeTextReplacer : BaseUnityPlugin
     {
         private readonly Dictionary<string, string> replacements = new Dictionary<string, string>();
+        private readonly Dictionary<string, string> normalizedReplacements = new Dictionary<string, string>();
 
         private void Awake()
         {
@@ -47,6 +49,7 @@ namespace Mirage7KoreanPatch
                 if (!string.IsNullOrWhiteSpace(source) && !string.IsNullOrWhiteSpace(korean) && source != korean)
                 {
                     replacements[source] = korean;
+                    normalizedReplacements[Normalize(source)] = korean;
                 }
             }
 
@@ -83,16 +86,104 @@ namespace Mirage7KoreanPatch
                     continue;
                 }
 
-                if (replacements.TryGetValue(current, out var replacement))
+                if (TryReplace(current, out var replacement))
+                {
+                    text.text = replacement;
+                }
+            }
+
+            foreach (var text in Resources.FindObjectsOfTypeAll<Text>())
+            {
+                if (text == null)
+                {
+                    continue;
+                }
+
+                var current = text.text;
+                if (current == null)
+                {
+                    continue;
+                }
+
+                if (TryReplace(current, out var replacement))
+                {
+                    text.text = replacement;
+                }
+            }
+
+            foreach (var text in Resources.FindObjectsOfTypeAll<TextMesh>())
+            {
+                if (text == null)
+                {
+                    continue;
+                }
+
+                var current = text.text;
+                if (current == null)
+                {
+                    continue;
+                }
+
+                if (TryReplace(current, out var replacement))
                 {
                     text.text = replacement;
                 }
             }
         }
 
+        private bool TryReplace(string current, out string replacement)
+        {
+            if (replacements.TryGetValue(current, out replacement))
+            {
+                return true;
+            }
+
+            var trimmed = current.Trim();
+            if (trimmed != current && replacements.TryGetValue(trimmed, out replacement))
+            {
+                replacement = current.Replace(trimmed, replacement);
+                return true;
+            }
+
+            if (normalizedReplacements.TryGetValue(Normalize(current), out replacement))
+            {
+                return true;
+            }
+
+            foreach (var pair in replacements)
+            {
+                if (pair.Key.Length < 4)
+                {
+                    continue;
+                }
+
+                if (current.Contains(pair.Key))
+                {
+                    replacement = current.Replace(pair.Key, pair.Value);
+                    return true;
+                }
+            }
+
+            replacement = null;
+            return false;
+        }
+
         private static string Unescape(string value)
         {
             return value.Replace("\\n", "\n").Replace("\\t", "\t").Replace("\\r", "\r");
+        }
+
+        private static string Normalize(string value)
+        {
+            return value
+                .Replace("\r\n", "\n")
+                .Replace("\r", "\n")
+                .Replace("\n", " ")
+                .Replace("’", "'")
+                .Replace("‘", "'")
+                .Replace("“", "\"")
+                .Replace("”", "\"")
+                .Trim();
         }
     }
 }
