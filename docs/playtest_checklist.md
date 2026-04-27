@@ -7,8 +7,9 @@ This checklist starts after Korean TextAssets and Korean-capable TMP font assets
 Local apply state:
 
 - Game path: `C:\Games\Mirage 7`
-- Bundle/catalog backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
+- Bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
 - Font fallback log after launch: `C:\Games\Mirage 7\BepInEx\LogOutput.log`
+- CRC bypass plugin: `C:\Games\Mirage 7\BepInEx\plugins\Mirage7AddressablesCrcBypass.dll`
 - Current font plugin state: disabled as `Mirage7KoreanFontFallback.dll.disabled`; first confirm the catalog-aware text patch loads, then continue font work if Hangul renders as boxes or blanks.
 
 ## Smoke Test

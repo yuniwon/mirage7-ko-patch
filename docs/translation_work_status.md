@@ -11,8 +11,8 @@ Updated: 2026-04-27, in-game playtest apply 1
 - Segment rows processed: 1106
 - Structural QA result: 0 issues in `qa/translation_issues.tsv`
 - In-game test install: applied to `C:\Games\Mirage 7` by replacing the duplicated `*_ENG` TextAssets in 13 Addressables bundles with the Korean working text.
-- Original bundle/catalog backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
-- Catalog handling: patched bundles have `m_Crc` set to `0` in Addressables `AssetBundleRequestOptions` so Unity skips CRC validation for the modified local bundles.
+- Original bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
+- Catalog handling: `catalog.json` is restored to the original file. CRC validation is bypassed at runtime by `Mirage7AddressablesCrcBypass.dll`, which patches Addressables `AssetBundleRequestOptions.Crc` to return `0`.
 - Font support: BepInEx 5 x86 is installed, but `Mirage7KoreanFontFallback.dll` is currently disabled as `Mirage7KoreanFontFallback.dll.disabled` after the first smoke attempt showed runtime font creation failure.
 - Polishing passes 1-5: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, remaining machine-translation residue in core item/exploration text, and Korean gamer persona review findings.
 
@@ -81,7 +81,7 @@ Follow `working/glossary.tsv` as the current source of truth. Important locked t
 ## Known Remaining Risks
 
 - The shipped TMP font assets still do not contain Hangul; Korean rendering may show missing glyphs until the TMP font fallback path is replaced or fixed.
-- Addressables bundle injection now includes catalog CRC bypass data, but it still needs a full game launch smoke check.
+- Addressables bundle injection now depends on the BepInEx CRC bypass plugin and still needs a full game launch smoke check.
 - UI line length has not been verified in-game.
 - Some non-core environmental lines may still read too literal and should be polished from screenshots, but the highest-risk machine-translation residue in core item/objective/dialogue files has been reduced.
 - `Celestial Chanter`, `Waterleaf`, `Lizard Eye`, and some system terms are still marked provisional or unresolved in the glossary until screen context is available.
@@ -99,5 +99,5 @@ Before public packaging:
    - Temple of Aranya
    - Moon Palace final reveal
 2. If Hangul renders as boxes or blanks, keep the current text/catalog patch and revise the TMP font fallback path before continuing translation QA.
-3. If Addressables fail to load, restore the backed-up bundles and catalog from `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328` and switch to a runtime text replacement path.
+3. If Addressables fail to load, restore the backed-up bundles from `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328` and switch fully to a runtime text replacement path.
 4. Feed screenshot findings back into `working/glossary.tsv` and `tools/post_edit_ko_segments.py`.
