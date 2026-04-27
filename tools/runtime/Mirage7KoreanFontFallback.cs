@@ -13,6 +13,7 @@ namespace Mirage7KoreanPatch
     public sealed class Mirage7KoreanFontFallback : BaseUnityPlugin
     {
         private TMP_FontAsset koreanFallback;
+        private bool fontCreationFailed;
 
         private void Awake()
         {
@@ -33,9 +34,14 @@ namespace Mirage7KoreanPatch
         {
             if (koreanFallback == null)
             {
+                if (fontCreationFailed)
+                {
+                    return;
+                }
                 koreanFallback = CreateKoreanFallback();
                 if (koreanFallback == null)
                 {
+                    fontCreationFailed = true;
                     return;
                 }
             }
@@ -69,6 +75,11 @@ namespace Mirage7KoreanPatch
                 4096,
                 AtlasPopulationMode.Dynamic,
                 true);
+            if (asset == null)
+            {
+                Logger.LogWarning("Korean TMP fallback font creation failed.");
+                return null;
+            }
             asset.name = "Mirage7 Korean Fallback";
             asset.atlasPopulationMode = AtlasPopulationMode.Dynamic;
             asset.isMultiAtlasTexturesEnabled = true;

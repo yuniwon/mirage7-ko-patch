@@ -11,8 +11,9 @@ Updated: 2026-04-27, in-game playtest apply 1
 - Segment rows processed: 1106
 - Structural QA result: 0 issues in `qa/translation_issues.tsv`
 - In-game test install: applied to `C:\Games\Mirage 7` by replacing the duplicated `*_ENG` TextAssets in 13 Addressables bundles with the Korean working text.
-- Original bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-225122`
-- Font support: BepInEx 5 x86 installed with `Mirage7KoreanFontFallback.dll`, which injects a dynamic TMP fallback from Windows Malgun Gothic.
+- Original bundle/catalog backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
+- Catalog handling: patched bundles have `m_Crc` set to `0` in Addressables `AssetBundleRequestOptions` so Unity skips CRC validation for the modified local bundles.
+- Font support: BepInEx 5 x86 is installed, but `Mirage7KoreanFontFallback.dll` is currently disabled as `Mirage7KoreanFontFallback.dll.disabled` after the first smoke attempt showed runtime font creation failure.
 - Polishing passes 1-5: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, remaining machine-translation residue in core item/exploration text, and Korean gamer persona review findings.
 
 This is the first in-game playtest candidate. It has been injected into the local Steam install for manual testing, but actual UI layout, scene coverage, and font rendering still need to be checked in-game.
@@ -79,8 +80,8 @@ Follow `working/glossary.tsv` as the current source of truth. Important locked t
 
 ## Known Remaining Risks
 
-- The shipped TMP font assets still do not contain Hangul; Korean rendering currently depends on the BepInEx fallback plugin loading correctly.
-- Addressables bundle injection now works on the local install, but catalog CRC behavior has not been tested across a full game launch/update cycle.
+- The shipped TMP font assets still do not contain Hangul; Korean rendering may show missing glyphs until the TMP font fallback path is replaced or fixed.
+- Addressables bundle injection now includes catalog CRC bypass data, but it still needs a full game launch smoke check.
 - UI line length has not been verified in-game.
 - Some non-core environmental lines may still read too literal and should be polished from screenshots, but the highest-risk machine-translation residue in core item/objective/dialogue files has been reduced.
 - `Celestial Chanter`, `Waterleaf`, `Lizard Eye`, and some system terms are still marked provisional or unresolved in the glossary until screen context is available.
@@ -97,6 +98,6 @@ Before public packaging:
    - Oasis of Jala
    - Temple of Aranya
    - Moon Palace final reveal
-2. If Hangul renders as boxes or blanks, inspect `C:\Games\Mirage 7\BepInEx\LogOutput.log` and revise the TMP fallback plugin before continuing translation QA.
-3. If Addressables fail to load, restore the backed-up bundles from `C:\Games\Mirage 7\_ko_patch_backup\20260427-225122` and switch to a catalog-aware or runtime text replacement path.
+2. If Hangul renders as boxes or blanks, keep the current text/catalog patch and revise the TMP font fallback path before continuing translation QA.
+3. If Addressables fail to load, restore the backed-up bundles and catalog from `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328` and switch to a runtime text replacement path.
 4. Feed screenshot findings back into `working/glossary.tsv` and `tools/post_edit_ko_segments.py`.
