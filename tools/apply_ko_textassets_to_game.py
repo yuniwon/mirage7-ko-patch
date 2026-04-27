@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Patch Mirage 7 Addressables TextAssets in-place for local Korean playtest."""
+"""Patch Mirage 7 Unity TextAssets in-place for local Korean playtest."""
 
 from __future__ import annotations
 
@@ -29,8 +29,14 @@ def load_korean_assets(textasset_dir: Path) -> dict[str, str]:
     return replacements
 
 
-def patch_bundle(bundle: Path, replacements: dict[str, str]) -> list[str]:
-    env = UnityPy.load(str(bundle))
+def denormalize_text(text: str, original: str) -> str:
+    if "\r\n" in original:
+        return text.replace("\n", "\r\n")
+    return text
+
+
+def patch_unity_file(path: Path, replacements: dict[str, str]) -> list[str]:
+    env = UnityPy.load(str(path))
     patched: list[str] = []
     for obj in env.objects:
         if obj.type.name != "TextAsset":
@@ -40,19 +46,20 @@ def patch_bundle(bundle: Path, replacements: dict[str, str]) -> list[str]:
         replacement = replacements.get(name)
         if replacement is None:
             continue
-        if normalize_text(str(data.m_Script)) == replacement:
+        original = str(data.m_Script)
+        if normalize_text(original) == replacement:
             continue
-        data.m_Script = replacement
+        data.m_Script = denormalize_text(replacement, original)
         data.save()
         patched.append(name)
 
     if patched:
-        bundle.write_bytes(env.file.save())
+        path.write_bytes(env.file.save())
     return patched
 
 
-def verify_bundle(bundle: Path, replacements: dict[str, str], expected_names: set[str]) -> list[str]:
-    env = UnityPy.load(str(bundle))
+def verify_unity_file(path: Path, replacements: dict[str, str], expected_names: set[str]) -> list[str]:
+    env = UnityPy.load(str(path))
     verified: set[str] = set()
     for obj in env.objects:
         if obj.type.name != "TextAsset":
@@ -62,6 +69,19 @@ def verify_bundle(bundle: Path, replacements: dict[str, str], expected_names: se
         if name in expected_names and normalize_text(str(data.m_Script)) == replacements[name]:
             verified.add(name)
     return sorted(expected_names - verified)
+
+
+def find_textasset_names(path: Path, replacements: dict[str, str]) -> list[str]:
+    env = UnityPy.load(str(path))
+    names = []
+    for obj in env.objects:
+        if obj.type.name != "TextAsset":
+            continue
+        data = obj.read()
+        name = getattr(data, "name", "") or getattr(data, "m_Name", "")
+        if name in replacements:
+            names.append(name)
+    return names
 
 
 def main() -> int:
@@ -75,52 +95,48 @@ def main() -> int:
     repo_root = Path.cwd()
     game_root = Path(args.game_root).resolve()
     textasset_dir = (repo_root / args.textassets).resolve()
-    bundle_dir = game_root / "Mirage7_Data" / "StreamingAssets" / "aa" / "StandaloneWindows"
+    data_dir = game_root / "Mirage7_Data"
+    bundle_dir = data_dir / "StreamingAssets" / "aa" / "StandaloneWindows"
     if not bundle_dir.exists():
         raise SystemExit(f"Bundle directory not found: {bundle_dir}")
+    if not data_dir.exists():
+        raise SystemExit(f"Data directory not found: {data_dir}")
 
     replacements = load_korean_assets(textasset_dir)
     timestamp = time.strftime("%Y%m%d-%H%M%S")
     backup_root = Path(args.backup_root).resolve() if args.backup_root else game_root / "_ko_patch_backup" / timestamp
     changed: list[dict[str, object]] = []
 
-    for bundle in sorted(bundle_dir.glob("*.bundle")):
-        env = UnityPy.load(str(bundle))
-        names = []
-        for obj in env.objects:
-            if obj.type.name != "TextAsset":
-                continue
-            data = obj.read()
-            name = getattr(data, "name", "") or getattr(data, "m_Name", "")
-            if name in replacements:
-                names.append(name)
+    candidate_files = sorted(bundle_dir.glob("*.bundle")) + sorted(data_dir.glob("*.assets"))
+    for unity_file in candidate_files:
+        names = find_textasset_names(unity_file, replacements)
         if not names:
             continue
 
         if args.dry_run:
-            changed.append({"bundle": str(bundle), "assets": sorted(names), "dry_run": True})
+            changed.append({"file": str(unity_file), "assets": sorted(names), "dry_run": True})
             continue
 
-        backup_path = backup_root / bundle.relative_to(game_root)
+        backup_path = backup_root / unity_file.relative_to(game_root)
         backup_path.parent.mkdir(parents=True, exist_ok=True)
         if not backup_path.exists():
-            shutil.copy2(bundle, backup_path)
+            shutil.copy2(unity_file, backup_path)
 
-        patched = patch_bundle(bundle, replacements)
-        missing = verify_bundle(bundle, replacements, set(names))
+        patched = patch_unity_file(unity_file, replacements)
+        missing = verify_unity_file(unity_file, replacements, set(names))
         if missing:
-            raise SystemExit(f"Verification failed for {bundle.name}: {missing}")
-        changed.append({"bundle": str(bundle), "backup": str(backup_path), "assets": sorted(names), "patched": sorted(patched)})
+            raise SystemExit(f"Verification failed for {unity_file.name}: {missing}")
+        changed.append({"file": str(unity_file), "backup": str(backup_path), "assets": sorted(names), "patched": sorted(patched)})
 
     if not changed:
-        raise SystemExit("No matching English TextAssets found in bundles.")
+        raise SystemExit("No matching English TextAssets found in game files.")
 
     if not args.dry_run:
         backup_root.mkdir(parents=True, exist_ok=True)
         manifest_path = backup_root / "patch_manifest.json"
         manifest_path.write_text(json.dumps(changed, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    print(json.dumps({"backup_root": None if args.dry_run else str(backup_root), "bundles": len(changed)}, indent=2, ensure_ascii=False))
+    print(json.dumps({"backup_root": None if args.dry_run else str(backup_root), "files": len(changed)}, indent=2, ensure_ascii=False))
     return 0
 
 

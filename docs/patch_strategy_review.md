@@ -32,6 +32,8 @@ The current bundle injection is not wrong, but it is incomplete for Mirage 7.
 
 Runtime visible-text replacement is acceptable as a diagnostic/playtest bridge, especially for finding what text is still escaping the data patch. It should not be treated as the final high-quality patch format unless direct asset replacement proves too risky.
 
+Update after text probing: gameplay and menu text also exists in built-in Unity asset files, especially `Mirage7_Data\sharedassets1.assets`. The active Drakkar tables for examples such as `Lore_ENG`, `Collectibles_ENG`, `Desert Objectives_ENG`, and `Menu_ENG` must be patched there as well as in Addressables bundles.
+
 ## Recommended Direction
 
 1. Keep the current playable build as a diagnostic environment.
@@ -48,9 +50,17 @@ Runtime visible-text replacement is acceptable as a diagnostic/playtest bridge, 
    - code-generated text: patch the generating method or dictionary load path.
 5. Keep runtime text replacement only for strings that are generated too late or too dynamically to patch safely.
 
+## 2026-04-27 Probe Result
+
+`Mirage7TextProbe.tsv` captured 705 rows across `Main Menu` and `Desert`. Of 108 unique visible text values, 85 already had Korean translations. The user's screenshot examples were in that translated set, so the issue was confirmed as a patch-target problem rather than a translation-coverage problem.
+
+The direct patcher was updated to include `Mirage7_Data\*.assets`. Applying it patched `sharedassets1.assets`, and verification confirmed sampled strings such as `Nadira's diary`, `Sandigger tendon`, and `Kill the Sandigger` were replaced in the active built-in TextAssets.
+
 ## Immediate Next Step
 
-`Mirage7TextProbe.dll` is now the diagnostic path for direct patching. It does not alter text. It writes `C:\Games\Mirage 7\BepInEx\Mirage7TextProbe.tsv` with visible text components and string fields so untranslated English can be traced back to scene objects or script data.
+Retest with runtime replacement still disabled. If the notebook, item detail, objectives, and menu now show Korean, keep the direct TextAsset path and remove the visible-text replacer from release packaging. If any English remains, use `Mirage7TextProbe.dll` again to classify it as a missing working-set row, a serialized scene `TMP_Text.m_text`, or a non-TextAsset Drakkar/code path.
+
+`Mirage7TextProbe.dll` is the diagnostic path for direct patching. It does not alter text. It writes `C:\Games\Mirage 7\BepInEx\Mirage7TextProbe.tsv` with visible text components and string fields so untranslated English can be traced back to scene objects or script data.
 
 Use it with runtime replacement disabled:
 
