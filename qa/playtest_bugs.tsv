@@ -1,0 +1,2 @@
+id	code	status	detail
+runtime:LoreUIDuplicates	ui_duplicate_lore_items	open	일지 탭을 닫았다 다시 열 때 기존 목록을 비우지 않고 LoreItem clone이 중복 생성되는 것으로 보임. 2026-04-27 프로브에서 pn_FirstNote_1이 한 시점에 7개, NadiraLog가 다른 시점에 3개 생성됨. Lore_ENG/Lore_KOR의 id 자체는 중복 없음.

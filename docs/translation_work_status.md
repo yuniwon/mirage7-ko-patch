@@ -1,23 +1,24 @@
 # Mirage 7 Korean Translation Work Status
 
-Updated: 2026-04-27, in-game playtest apply 1
+Updated: 2026-04-28, Lore manual review pass 1
 
 ## Current State
 
 - Source baseline: Steam Windows build installed at `C:\Games\Mirage 7`
-- Text source: Unity Addressables TextAssets
+- Text source: Unity TextAssets in Addressables bundles and built-in `Mirage7_Data\*.assets`
 - Korean working output: `working/ko/textassets`
 - Generated Korean TextAsset files: 32
 - Segment rows processed: 1106
-- Structural QA result: 0 issues in `qa/translation_issues.tsv`
-- In-game test install: applied to `C:\Games\Mirage 7` by replacing the duplicated `*_ENG` TextAssets in 13 Addressables bundles with the Korean working text.
-- Original bundle backup: `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328`
+- Structural QA result: 0 issues from `python tools\qa_translation_segments.py working\ko\ko_segments.tsv --out qa\translation_issues_auto.tsv`
+- In-game test install: applied to `C:\Games\Mirage 7` by replacing duplicated `*_ENG` TextAssets in Addressables bundles and built-in Unity `.assets` files with the Korean working text.
+- Latest local game backup: `C:\Games\Mirage 7\_ko_patch_backup\20260428-001451`
 - Catalog handling: `catalog.json` is restored to the original file. CRC validation is bypassed at runtime by `Mirage7AddressablesCrcBypass.dll`, which patches Addressables `AssetBundleRequestOptions.Crc` to return `0`.
 - Runtime text support: `Mirage7RuntimeTextReplacer.dll` is currently disabled as `Mirage7RuntimeTextReplacer.dll.disabled` so direct bundle/TextAsset patch coverage can be verified without visible-text interception.
 - Font support: BepInEx 5 x86 is installed and `Mirage7KoreanFontFallback.dll` is active with guarded TMP fallback creation from Windows Korean fonts.
 - Polishing passes 1-5: applied to objectives, tutorials, common interaction barks, inventory/item descriptions, diary entries, major lore documents, Temple of Aranya, Oasis of Jala, Moon Palace key scenes, hybrid narration, remaining machine-translation residue in core item/exploration text, and Korean gamer persona review findings.
+- Lore manual review pass 1: all `Lore_ENG` title/content rows were reread against the source and localization bible, then rewritten manually for diary, experiment report, legend, and recipe tone.
 
-This is the first in-game playtest candidate. It has been injected into the local Steam install for manual testing, but actual UI layout, scene coverage, and font rendering still need to be checked in-game.
+This is still a playtest candidate, not a release candidate. Hangul rendering is working in-game, but translation quality now needs category-by-category manual review instead of relying on the machine-assisted draft.
 
 ## What Was Done
 
@@ -27,6 +28,7 @@ This is the first in-game playtest candidate. It has been injected into the loca
 - Kept structural `{id}` values in lore records unchanged to avoid runtime reference breakage.
 - Rebuilt 32 `_KOR.txt` TextAssets from the working segment table.
 - Applied the Korean text over the runtime `*_ENG` TextAssets so the existing English language path loads Korean during playtest.
+- Confirmed that important gameplay/lore text is loaded from `sharedassets1.assets`, not only Addressables bundles.
 - Added BepInEx runtime helpers for Addressables CRC bypass, visible TMP text replacement, and Korean TMP font fallback.
 - Ran QA for:
   - missing Korean text
@@ -49,13 +51,13 @@ High-impact areas received manual polish:
 - Moon Palace / final reveal sequence
 - objectives, tutorials, and common interaction feedback
 - diary entries
-- major Project Mirage lore documents
+- major Project Mirage lore documents; `Lore_ENG` now has a complete manual review pass
 - core inventory/item descriptions
 - hybrid narration and major objective text
 - residual machine-translation terms such as `입니다/이에요` in item descriptions, duplicate names, and overly literal object labels
 - Korean gamer persona feedback items recorded in `qa/gamer_persona_feedback_20260427.md`
 
-Lower-risk environmental lines and some secondary object descriptions are still machine-assisted with deterministic post-edits. These should be reviewed during playtest by screenshot and scene context rather than line-by-line before injection.
+Lower-risk environmental lines, some secondary object descriptions, and later dialogue outside the first reviewed batches may still contain machine-translation residue. These should be reviewed by category and scene context before release.
 
 ## Locked Terms
 
@@ -86,6 +88,7 @@ Follow `working/glossary.tsv` as the current source of truth. Important locked t
 - UI line length has not been verified in-game.
 - Some non-core environmental lines may still read too literal and should be polished from screenshots, but the highest-risk machine-translation residue in core item/objective/dialogue files has been reduced.
 - `Celestial Chanter`, `Waterleaf`, `Lizard Eye`, and some system terms are still marked provisional or unresolved in the glossary until screen context is available.
+- Lore tab duplicate entries are recorded in `qa/playtest_bugs.tsv`; current evidence points to an original UI list-refresh bug, not duplicated Korean text rows.
 
 ## Next Gate
 
@@ -101,4 +104,4 @@ Before public packaging:
    - Moon Palace final reveal
 2. If Hangul renders as boxes or blanks, keep the current text/catalog patch and revise the TMP font fallback path before continuing translation QA.
 3. If Addressables fail to load, restore the backed-up bundles from `C:\Games\Mirage 7\_ko_patch_backup\20260427-230328` and switch fully to a runtime text replacement path.
-4. Feed screenshot findings back into `working/glossary.tsv` and `tools/post_edit_ko_segments.py`.
+4. Continue manual review by category, starting with the dialogue-heavy files most likely to expose machine-translation tone.

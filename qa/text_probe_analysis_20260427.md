@@ -49,3 +49,14 @@ Post-apply verification confirmed `sharedassets1.assets` no longer contains the 
 - The probe still found 23 visible unique strings missing from the Korean map. Most are structural, key names, credit lists, button glyphs, version text, or rich-text wrappers.
 - Runtime text replacement remains disabled. The next in-game test should confirm whether direct `sharedassets1.assets` patching fixes the user's notebook, item, objective, and menu examples.
 - `Mirage7TextProbe.dll` is still diagnostic-only and can remain enabled for the next test run.
+
+## Lore UI Duplicate Bug
+
+Follow-up playtest showed Korean text rendering correctly, but the lore list can duplicate entries after reopening the lore tab. The source tables are not duplicated: both `Lore_ENG` and `Lore_KOR` contain one `NadiraLog` and one `pn_FirstNote_1`.
+
+The runtime probe captured duplicated `LoreItem.loreTag` values:
+
+- `pn_FirstNote_1`: 7 clones at `23:58:06` in `Desert 2`
+- `NadiraLog`: 3 clones at `23:58:59` in `Desert 2`
+
+Assessment: this is likely an original UI list-refresh bug where the lore tab repopulates without clearing existing children. It is not caused by duplicated Korean text rows.
