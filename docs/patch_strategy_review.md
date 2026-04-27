@@ -50,4 +50,13 @@ Runtime visible-text replacement is acceptable as a diagnostic/playtest bridge, 
 
 ## Immediate Next Step
 
-Build `Mirage7TextProbe.dll` to dump all visible text objects and untranslated English strings during playtest. This will turn screenshot-only feedback into patchable object paths and asset ownership.
+`Mirage7TextProbe.dll` is now the diagnostic path for direct patching. It does not alter text. It writes `C:\Games\Mirage 7\BepInEx\Mirage7TextProbe.tsv` with visible text components and string fields so untranslated English can be traced back to scene objects or script data.
+
+Use it with runtime replacement disabled:
+
+- keep `Mirage7AddressablesCrcBypass.dll`
+- keep `Mirage7KoreanFontFallback.dll`
+- keep `Mirage7RuntimeTextReplacer.dll.disabled`
+- enable `Mirage7TextProbe.dll`
+
+Then open representative screens: main menu, load menu, inventory item detail, diary, notebook/lore, tutorial prompt, and pause menu.
