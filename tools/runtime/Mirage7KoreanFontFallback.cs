@@ -59,13 +59,26 @@ namespace Mirage7KoreanPatch
 
         private TMP_FontAsset CreateKoreanFallback()
         {
-            var font = CreateFont();
-            if (font == null)
+            foreach (var font in CreateFontCandidates())
             {
-                Logger.LogWarning("No Korean-capable Windows font was found.");
-                return null;
+                var asset = CreateFontAsset(font);
+                if (asset != null)
+                {
+                    Logger.LogInfo("Created Korean TMP fallback font from Windows font: " + font.name);
+                    return asset;
+                }
             }
 
+            Logger.LogWarning("No Korean-capable Windows font could be loaded as a TMP fallback.");
+            return null;
+        }
+
+        private TMP_FontAsset CreateFontAsset(Font font)
+        {
+            if (font == null)
+            {
+                return null;
+            }
             var asset = TMP_FontAsset.CreateFontAsset(
                 font,
                 90,
@@ -84,12 +97,26 @@ namespace Mirage7KoreanPatch
             asset.atlasPopulationMode = AtlasPopulationMode.Dynamic;
             asset.isMultiAtlasTexturesEnabled = true;
             DontDestroyOnLoad(asset);
-            Logger.LogInfo("Created Korean TMP fallback font from Windows font.");
             return asset;
         }
 
-        private Font CreateFont()
+        private IEnumerable<Font> CreateFontCandidates()
         {
+            var candidates = new[]
+            {
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgun.ttf"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgunbd.ttf"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgunsl.ttf")
+            };
+
+            foreach (var path in candidates)
+            {
+                if (File.Exists(path))
+                {
+                    yield return new Font(path);
+                }
+            }
+
             var fonts = Font.GetOSInstalledFontNames();
             foreach (var name in new[] { "Malgun Gothic", "맑은 고딕", "Arial Unicode MS" })
             {
@@ -97,25 +124,10 @@ namespace Mirage7KoreanPatch
                 {
                     if (string.Equals(installed, name, StringComparison.OrdinalIgnoreCase))
                     {
-                        return Font.CreateDynamicFontFromOSFont(installed, 90);
+                        yield return Font.CreateDynamicFontFromOSFont(installed, 90);
                     }
                 }
             }
-
-            var candidates = new[]
-            {
-                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgun.ttf"),
-                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), "malgunbd.ttf")
-            };
-
-            foreach (var path in candidates)
-            {
-                if (File.Exists(path))
-                {
-                    return new Font(path);
-                }
-            }
-            return null;
         }
 
         private static void AddToGlobalFallbacks(TMP_FontAsset fontAsset)
